@@ -457,7 +457,23 @@ class PDFVerifierSupportsApp(ctk.CTkFrame):
         
         self.input_text = ctk.CTkTextbox(panel, height=80, font=ctk.CTkFont(family="Consolas", size=11))
         self.input_text.pack(fill="x", padx=6, pady=(0,6))
-    
+
+
+
+    def _ordenar_columna(self, tv, col, reverse=False):
+
+        datos = [
+            (os.path.basename(tv.set(k, col)), k)
+            for k in tv.get_children("")
+        ]
+
+        datos.sort(reverse=reverse)
+
+        for index, (val, k) in enumerate(datos):
+            tv.move(k, "", index)
+
+        tv.heading(col, command=lambda: self._ordenar_columna(tv, col, not reverse))
+            
     def _build_results_panel(self):
         panel = ctk.CTkFrame(self)
         panel.grid(row=2, column=0, sticky="nsew", padx=6, pady=(0,6))
@@ -491,6 +507,10 @@ class PDFVerifierSupportsApp(ctk.CTkFrame):
         self.table.column("crc", width=280)
         self.table.column("opf", width=280)
         self.table.column("estado", width=180)
+
+        for col in self.table["columns"]:
+            self.table.heading(col, text=col,
+                        command=lambda c=col: self._ordenar_columna(self.table, c, False))
         
         scroll_y = ttk.Scrollbar(table_frame, orient="vertical", command=self.table.yview)
         scroll_x = ttk.Scrollbar(table_frame, orient="horizontal", command=self.table.xview)
@@ -499,6 +519,7 @@ class PDFVerifierSupportsApp(ctk.CTkFrame):
         self.table.grid(row=0, column=0, sticky="nsew")
         scroll_y.grid(row=0, column=1, sticky="ns")
         scroll_x.grid(row=1, column=0, sticky="ew")
+
     
     def _build_log_panel(self):
         panel = ctk.CTkFrame(self)
