@@ -1,0 +1,4471 @@
+{
+  "jornadas": [
+    {
+      "id": 41,
+      "nombre": "ARL COLMENA",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 74,
+      "nombre": "BANCO DE OCCIDENTE",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 77,
+      "nombre": "BANCOLOMBIA",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 24,
+      "nombre": "BIOANALISIS CLINICA SAS",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 59,
+      "nombre": "CENFIS",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": "2025-10-31T05:00:00.000000Z",
+      "estado": true
+    },
+    {
+      "id": 79,
+      "nombre": "CENTRO EMPRESA",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 58,
+      "nombre": "CHRISTUS AMBULATORIO 2",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": "2025-10-31T05:00:00.000000Z",
+      "estado": true
+    },
+    {
+      "id": 57,
+      "nombre": "CHRISTUS PALMA REAL",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": "2025-10-31T05:00:00.000000Z",
+      "estado": true
+    },
+    {
+      "id": 56,
+      "nombre": "CHRISTUS SALUD 1",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": "2025-10-31T05:00:00.000000Z",
+      "estado": true
+    },
+    {
+      "id": 53,
+      "nombre": "CHRISTUS SINERGIA",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": "2025-10-31T05:00:00.000000Z",
+      "estado": true
+    },
+    {
+      "id": 68,
+      "nombre": "CLINICA CASTELLANA",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 51,
+      "nombre": "CLINICA DE OCCIDENTE",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": "2025-10-31T05:00:00.000000Z",
+      "estado": true
+    },
+    {
+      "id": 66,
+      "nombre": "CLINICA DIME",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": "2025-10-31T05:00:00.000000Z",
+      "estado": true
+    },
+    {
+      "id": 54,
+      "nombre": "CLINICA IMBANACO",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": "2025-10-31T05:00:00.000000Z",
+      "estado": true
+    },
+    {
+      "id": 34,
+      "nombre": "CLINICA INTERPLASTICA S.A.S",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 75,
+      "nombre": "COLSUBSIDIO",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 81,
+      "nombre": "CONEXION SALUD IPS",
+      "descripcion": "PROGRAMA INICIA 09/03/2026",
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 31,
+      "nombre": "ENLACES Y SOLUCIONES PROFESIONALES",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 43,
+      "nombre": "EPS SOS",
+      "descripcion": null,
+      "fecha_fin": "2050-12-05T05:00:00.000000Z",
+      "estado": true
+    },
+    {
+      "id": 64,
+      "nombre": "FUNDACION VALLE LILI",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 46,
+      "nombre": "FVL BRILLADORA DIAMANTE",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 49,
+      "nombre": "FVL ICESI",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": "2025-10-31T05:00:00.000000Z",
+      "estado": true
+    },
+    {
+      "id": 69,
+      "nombre": "FVL SEDE ALFAGUARA",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": "2025-10-31T05:00:00.000000Z",
+      "estado": true
+    },
+    {
+      "id": 44,
+      "nombre": "FVL SEDE ESTACION",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": "2025-10-31T05:00:00.000000Z",
+      "estado": true
+    },
+    {
+      "id": 47,
+      "nombre": "FVL SEDE LIMONAR",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 45,
+      "nombre": "FVL SEDE PRINCIPAL",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 48,
+      "nombre": "FVL SEDE TEQUENDAMA",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": "2025-10-31T05:00:00.000000Z",
+      "estado": true
+    },
+    {
+      "id": 65,
+      "nombre": "GAMANUCLEAR",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": "2025-10-31T05:00:00.000000Z",
+      "estado": true
+    },
+    {
+      "id": 32,
+      "nombre": "GENCELL PHARMA S A S",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 55,
+      "nombre": "HEMATO ONCOLOGOS",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": "2025-10-31T05:00:00.000000Z",
+      "estado": true
+    },
+    {
+      "id": 78,
+      "nombre": "HOLGUINES",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 71,
+      "nombre": "INGREDION",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": "2025-11-30T05:00:00.000000Z",
+      "estado": true
+    },
+    {
+      "id": 67,
+      "nombre": "INSTITUTO RELIGIOSAS SAN JOSE",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": "2025-10-31T05:00:00.000000Z",
+      "estado": true
+    },
+    {
+      "id": 38,
+      "nombre": "INTRAMURAL IPS",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 27,
+      "nombre": "IPS SANTA CLARA",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 72,
+      "nombre": "IPS SANTA CLARA",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": "2025-11-30T05:00:00.000000Z",
+      "estado": true
+    },
+    {
+      "id": 15,
+      "nombre": "JORNADA ABC OCUPACIONAL",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 29,
+      "nombre": "JORNADA AQUARELA",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 5,
+      "nombre": "JORNADA BAXTER",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 6,
+      "nombre": "JORNADA CLS",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 8,
+      "nombre": "JORNADA COMFENALCO",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 10,
+      "nombre": "JORNADA COSMITET FERROCARRILES",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 9,
+      "nombre": "JORNADA COSMITET MAGISTERIO",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 1,
+      "nombre": "JORNADA COVID",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 4,
+      "nombre": "JORNADA ECOPETROL",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 39,
+      "nombre": "JORNADA EMI",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 25,
+      "nombre": "JORNADA GERS",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 14,
+      "nombre": "JORNADA HSEQ",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 35,
+      "nombre": "JORNADA ICONTEC",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 36,
+      "nombre": "JORNADA IMPADOC",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 40,
+      "nombre": "JORNADA MEVISALUD",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 11,
+      "nombre": "JORNADA MIPRES",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 17,
+      "nombre": "JORNADA MIPRES ASMET SALUD",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 18,
+      "nombre": "JORNADA MIPRES COOMEVA",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 16,
+      "nombre": "JORNADA MIPRES EMSSANAR",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 12,
+      "nombre": "JORNADA OMNISALUD",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 19,
+      "nombre": "JORNADA PAI SOS",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 26,
+      "nombre": "JORNADA QUINTA DE COLOMBIA S.A.S",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 7,
+      "nombre": "JORNADA RECUPERAR",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 13,
+      "nombre": "JORNADA SALUD LABORAL",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 37,
+      "nombre": "Jornada synlab colombia sas",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 28,
+      "nombre": "JORNADA UNIVALLE",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 3,
+      "nombre": "JORNADAS PACIENTES DOMICILIOS IPS",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 2,
+      "nombre": "JORNADAS PACIENTES PARTICULARES IPS",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 33,
+      "nombre": "María Isabel Portillo SAS",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 23,
+      "nombre": "MEDICRON IPS",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 52,
+      "nombre": "MENTE SANA",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": "2025-10-31T05:00:00.000000Z",
+      "estado": true
+    },
+    {
+      "id": 76,
+      "nombre": "PROTECCION",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 21,
+      "nombre": "RN FARALLONES",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 20,
+      "nombre": "RN OCCIDENTE",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 22,
+      "nombre": "RN REY DAVID",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 61,
+      "nombre": "SALAMANCA",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": "2025-10-31T05:00:00.000000Z",
+      "estado": true
+    },
+    {
+      "id": 60,
+      "nombre": "SALUD EN CASA",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": "2025-10-31T05:00:00.000000Z",
+      "estado": true
+    },
+    {
+      "id": 73,
+      "nombre": "SANACION Y VIDA",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": "2025-11-30T05:00:00.000000Z",
+      "estado": true
+    },
+    {
+      "id": 50,
+      "nombre": "SIES SALUD",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": "2025-10-31T05:00:00.000000Z",
+      "estado": true
+    },
+    {
+      "id": 82,
+      "nombre": "SOVOGIN",
+      "descripcion": "(Asociación Vallecaucana de Obstetricia y Ginecología)",
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 30,
+      "nombre": "SUPLIMED",
+      "descripcion": null,
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 80,
+      "nombre": "TUBOSA",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": null,
+      "estado": true
+    },
+    {
+      "id": 70,
+      "nombre": "Vital Healthcare VHC SAS",
+      "descripcion": null,
+      "fecha_fin": "2030-11-12T05:00:00.000000Z",
+      "estado": true
+    },
+    {
+      "id": 63,
+      "nombre": "WOUND CLINI",
+      "descripcion": "PROYECTO VAXTHERA",
+      "fecha_fin": "2025-10-31T05:00:00.000000Z",
+      "estado": true
+    }
+  ],
+  "sedes": [
+    {
+      "iIdSede": 22,
+      "varNombre": "* DESCONOCIDA",
+      "bActivo": 1
+    },
+    {
+      "iIdSede": 1,
+      "varNombre": "IPS PREVENTIVA FARALLONES",
+      "bActivo": 1
+    },
+    {
+      "iIdSede": 2,
+      "varNombre": "CLINICA OCCIDENTE",
+      "bActivo": 0
+    },
+    {
+      "iIdSede": 3,
+      "varNombre": "CLINICA VIDA CASA MADRE CANGURO",
+      "bActivo": 0
+    }
+  ],
+  "entidades": [
+    {
+      "iIdEntidad": 33,
+      "varNombre": "* ENTIDAD GOBIERNO",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 74,
+      "varNombre": "* NINGUNA",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 64,
+      "varNombre": "ACADEMIA FRANCIA DISEÑO Y BELLEZA",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 32,
+      "varNombre": "ARMADA NACIONAL",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 68,
+      "varNombre": "AXA COLPATRIA MEDICINA PREPAGADA",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 78,
+      "varNombre": "BIOANALISIS CLINICA SAS",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 8,
+      "varNombre": "CAFESALUD",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 53,
+      "varNombre": "CEDESA",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 54,
+      "varNombre": "CEDIMA",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 46,
+      "varNombre": "CENTRO DE SALUD FLORALIA",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 40,
+      "varNombre": "CENTRO DE SALUD LA RIVERA",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 41,
+      "varNombre": "CENTRO DE SALUD SILOÈ",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 38,
+      "varNombre": "CENTRO MEDICO DE CALI",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 39,
+      "varNombre": "CENTRO MEDICO IMBANACO",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 37,
+      "varNombre": "CENTRO MEDICO SAN JOSE",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 43,
+      "varNombre": "CENTRO MEDICO SAN MARTIN",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 49,
+      "varNombre": "CENTRO MEDICO SAN VICENTE",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 12,
+      "varNombre": "CLINICA  FARALLONES",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 48,
+      "varNombre": "CLINICA DE LOS REMEDIOS",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 21,
+      "varNombre": "CLINICA DE OCCIDENTE",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 80,
+      "varNombre": "CLINICA OCCIDENTE",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 81,
+      "varNombre": "CLINICA REY DAVID",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 35,
+      "varNombre": "CLINICA SEBASTIAN DE BELALCAZAR",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 50,
+      "varNombre": "COLEGIO BOLIVAR",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 20,
+      "varNombre": "COLGATE PALM.",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 90,
+      "varNombre": "COLMEDIA",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 13,
+      "varNombre": "COLMENA",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 4,
+      "varNombre": "COLPATRIA EPS",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 6,
+      "varNombre": "COLPATRIA PREPAGO",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 22,
+      "varNombre": "COLSEGUROS",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 67,
+      "varNombre": "COMBUSTIBLES JUANCHITO",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 18,
+      "varNombre": "COMFANDI",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 23,
+      "varNombre": "COMFENALCO",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 24,
+      "varNombre": "COMSALUD",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 63,
+      "varNombre": "CONSORCIO INTEGRACIÓN 16",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 85,
+      "varNombre": "CONSORCIO MORENO TAFURT SA",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 3,
+      "varNombre": "COOMEVA EPS",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 31,
+      "varNombre": "COOMEVA EPS SERVIDOR",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 5,
+      "varNombre": "COOMEVA PREPAGO",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 30,
+      "varNombre": "COOMEVA UBA IMBAN.",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 29,
+      "varNombre": "COOMEVA UBA TEQ.",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 89,
+      "varNombre": "COORPORACION CLS",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 14,
+      "varNombre": "COSMISUR",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 94,
+      "varNombre": "COSMITET FERROS",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 10,
+      "varNombre": "CRUZ BLANCA",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 82,
+      "varNombre": "CUIDAME IPS",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 27,
+      "varNombre": "CUIDAR S.A.",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 66,
+      "varNombre": "DELTA HELICOPTEROS SAS",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 16,
+      "varNombre": "ECOPETROL",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 76,
+      "varNombre": "EDIFICIO DE COLORES",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 95,
+      "varNombre": "EFFICOMERCE",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 71,
+      "varNombre": "EMI-EMPRESA DE MEDICINA INTEGRAL S.A:",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 100,
+      "varNombre": "EMSSANAR",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 97,
+      "varNombre": "EPS SOS",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 88,
+      "varNombre": "ESTUDIANTES",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 2,
+      "varNombre": "EXTERNA",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 93,
+      "varNombre": "FEYA",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 59,
+      "varNombre": "FONDO DE EMPLEADOS BTB COLOMBIA",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 72,
+      "varNombre": "FONDO NACIONAL DE GESTION DE RIESGOS DE DESATRES",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 96,
+      "varNombre": "FUNDACION VALLE DE LILI",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 75,
+      "varNombre": "FUNDACION VALLE DEL LILI",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 61,
+      "varNombre": "G4S SECURE",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 19,
+      "varNombre": "GOBIERNO",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 83,
+      "varNombre": "GRUPO EMI SAS",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 44,
+      "varNombre": "HOSPITAL PRIMITIVO CRESPO",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 25,
+      "varNombre": "I.S.S.",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 65,
+      "varNombre": "INDUSTRIA COL DE PLASTICOS IMEC S.A.",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 77,
+      "varNombre": "IPS PREVENTIVA FARALLONES",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 91,
+      "varNombre": "IPS SAN MATIAS",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 79,
+      "varNombre": "IPS SANTA CLARA",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 84,
+      "varNombre": "JORNADA EMI",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 69,
+      "varNombre": "LASA S.A.",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 86,
+      "varNombre": "MAGISTERIO FOMAG",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 99,
+      "varNombre": "MIA IPS OCUPACIOANL SST",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 56,
+      "varNombre": "POLOINGSA",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 62,
+      "varNombre": "POTENCIA Y TECNOLOGÍAS INCORPORADAS S.A.",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 34,
+      "varNombre": "PROMOTORA DE TURISMO SANTIAGO DE CALI",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 47,
+      "varNombre": "PROSALUD FLORALIA",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 55,
+      "varNombre": "PROYECTA2 EN SALUD",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 70,
+      "varNombre": "R Y S VACUNACIONES SAS",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 102,
+      "varNombre": "RECUPERAR",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 9,
+      "varNombre": "S.O.S",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 17,
+      "varNombre": "SALUD TOTAL",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 36,
+      "varNombre": "SALUDCOOP",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 28,
+      "varNombre": "SANIDAD MILITAR",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 98,
+      "varNombre": "SEGUROS DE VIDA SURAMERICANA S.A",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 42,
+      "varNombre": "SERVITAL",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 7,
+      "varNombre": "SUSALUD",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 60,
+      "varNombre": "TMV INGENIERÍA",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 15,
+      "varNombre": "TUSALUD",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 92,
+      "varNombre": "UNICANCER",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 87,
+      "varNombre": "UNION PLASTICA",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 11,
+      "varNombre": "UNIVALLE",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 101,
+      "varNombre": "Vital Healthcare VHC SAS",
+      "bActivo": 1
+    },
+    {
+      "iIdEntidad": 1,
+      "varNombre": "C.V.F",
+      "bActivo": 0
+    }
+  ],
+  "doctores": [
+    {
+      "iIdMedico": 78,
+      "varNombres": "* MEDICO",
+      "varApellidos": "PARTICULAR",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 312,
+      "varNombres": "* MEDICO EPS",
+      "varApellidos": "*",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 106,
+      "varNombres": "ADRIANA",
+      "varApellidos": "BOHIGAS",
+      "varIdentificacion": "41464858",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 332,
+      "varNombres": "ADRIANA",
+      "varApellidos": "GALVEZ",
+      "varIdentificacion": null,
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 28,
+      "varNombres": "ALBA LUCIA",
+      "varApellidos": "VALENCIA DE ZULUAGA",
+      "varIdentificacion": "31.226.273",
+      "varEspecialidad": "gineco-obstetra",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 117,
+      "varNombres": "ALBERTO",
+      "varApellidos": "SANCHEZ DE LA PAVA",
+      "varIdentificacion": "16355347",
+      "varEspecialidad": "MEDICO  OCUPACIONAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 178,
+      "varNombres": "ALBERTO ",
+      "varApellidos": "AGUAYO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 256,
+      "varNombres": "ALBERTO",
+      "varApellidos": "CARDONA",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 299,
+      "varNombres": "ALBERTO C",
+      "varApellidos": "CASTILLO CORREA",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 183,
+      "varNombres": "ALEJANDRO ",
+      "varApellidos": "AGUDELO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 262,
+      "varNombres": "ALEJANDRO",
+      "varApellidos": "VICTORIA",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 303,
+      "varNombres": "ALEXANDER",
+      "varApellidos": "PRADA",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 97,
+      "varNombres": "ALVARO",
+      "varApellidos": "KAFURY",
+      "varIdentificacion": "6068940",
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 257,
+      "varNombres": "ALVARO HERNAN",
+      "varApellidos": "ORREGO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 53,
+      "varNombres": "ANA CECILIA",
+      "varApellidos": "KAFURY GOETA",
+      "varIdentificacion": "31898321",
+      "varEspecialidad": "gineco-obstetra",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 318,
+      "varNombres": "ANDERSON",
+      "varApellidos": "ANACONA",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 25,
+      "varNombres": "ANDRES",
+      "varApellidos": "PARDO DOMINGUEZ",
+      "varIdentificacion": "16694807",
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 355,
+      "varNombres": "ANDRES",
+      "varApellidos": "ANACONA",
+      "varIdentificacion": null,
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 39,
+      "varNombres": "ANDRES FELIPE",
+      "varApellidos": "ORDOÑEZ BONILLA",
+      "varIdentificacion": "",
+      "varEspecialidad": "gineco-obstetra",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 243,
+      "varNombres": "ANDRES FELIPE",
+      "varApellidos": "NUÑEZ",
+      "varIdentificacion": "16 767 144",
+      "varEspecialidad": "GINECOLOGO",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 124,
+      "varNombres": "ANDRES MAURICIO",
+      "varApellidos": "JACOME",
+      "varIdentificacion": "91256338",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 75,
+      "varNombres": "ANGELA MARIA",
+      "varApellidos": "HORMAZA MAFLA",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 33,
+      "varNombres": "ANGELY",
+      "varApellidos": "RAMOS",
+      "varIdentificacion": "",
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 23,
+      "varNombres": "ANTONIO JOSE",
+      "varApellidos": "MADRID PINILLA",
+      "varIdentificacion": "16547741",
+      "varEspecialidad": "PEDIATRIA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 230,
+      "varNombres": "ANTONIO JOSE",
+      "varApellidos": "LLAMAS PEREIRA",
+      "varIdentificacion": "9 294 981",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 87,
+      "varNombres": "ARLEX",
+      "varApellidos": "ECHEVERRY",
+      "varIdentificacion": "14952282",
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 71,
+      "varNombres": "ARMICSON FELIPE",
+      "varApellidos": "SOLANO MONTERO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 26,
+      "varNombres": "AUDREY MERY",
+      "varApellidos": "MATALLANA RHOADES",
+      "varIdentificacion": "",
+      "varEspecialidad": "pediatra endocrinologa",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 307,
+      "varNombres": "AUGUSTO",
+      "varApellidos": "RODRIGUEZ FLOREZ",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 131,
+      "varNombres": "BEATRIZ EUGENIA",
+      "varApellidos": "MARTINEZ",
+      "varIdentificacion": "31228834",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 154,
+      "varNombres": "BENILDA",
+      "varApellidos": "VERA",
+      "varIdentificacion": "",
+      "varEspecialidad": "",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 333,
+      "varNombres": "BIONALISIS",
+      "varApellidos": "SAS",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 181,
+      "varNombres": "CAMILO",
+      "varApellidos": "GOMEZ",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 188,
+      "varNombres": "CAMILO",
+      "varApellidos": "CAÑAS",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 203,
+      "varNombres": "CAMILO",
+      "varApellidos": "VARGAS",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 253,
+      "varNombres": "CAMILO",
+      "varApellidos": "HERNANDEZ DE ALBA",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 254,
+      "varNombres": "CAMILO",
+      "varApellidos": "HERNANDEZ DE ALBA",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 316,
+      "varNombres": "CAMILO",
+      "varApellidos": "GOMEZ",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 272,
+      "varNombres": "CAMPAÑA",
+      "varApellidos": "GLAXO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 107,
+      "varNombres": "CARLOS",
+      "varApellidos": "ARBOLEDA",
+      "varIdentificacion": "16446699",
+      "varEspecialidad": "GINECOLOGO",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 123,
+      "varNombres": "CARLOS",
+      "varApellidos": "JIMENEZ",
+      "varIdentificacion": "10545388",
+      "varEspecialidad": "PEDIATRA NEONATOLOGO",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 148,
+      "varNombres": "CARLOS",
+      "varApellidos": "QUINTERO",
+      "varIdentificacion": "16608869",
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 167,
+      "varNombres": "CARLOS",
+      "varApellidos": "CORTEZ",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 197,
+      "varNombres": "CARLOS",
+      "varApellidos": "ARBOLEDA",
+      "varIdentificacion": "16.446.699",
+      "varEspecialidad": "GINECOLOGO",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 224,
+      "varNombres": "CARLOS",
+      "varApellidos": "EGAS  R",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 244,
+      "varNombres": "CARLOS",
+      "varApellidos": "DIAZ",
+      "varIdentificacion": "16 744 770",
+      "varEspecialidad": "GINECOLOGO",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 315,
+      "varNombres": "CARLOS",
+      "varApellidos": "CORTES",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 177,
+      "varNombres": "CARLOS ALBERTO",
+      "varApellidos": "GONZALEZ",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 255,
+      "varNombres": "CARLOS ALBERTO",
+      "varApellidos": "OCAMPO B.",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 276,
+      "varNombres": "CARLOS ALBERTO",
+      "varApellidos": "VICTORIA",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 18,
+      "varNombres": "CARLOS GERMAN",
+      "varApellidos": "DIAZ REYES",
+      "varIdentificacion": "",
+      "varEspecialidad": "ginocologia colposcopia",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 320,
+      "varNombres": "CARMEN",
+      "varApellidos": "PRETE",
+      "varIdentificacion": null,
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 35,
+      "varNombres": "CAROLINA",
+      "varApellidos": "FERNANDEZ",
+      "varIdentificacion": "",
+      "varEspecialidad": "gineco-obstetra",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 92,
+      "varNombres": "CAROLINA",
+      "varApellidos": "SAUCEDO MEJIA",
+      "varIdentificacion": "669300803",
+      "varEspecialidad": "ENFERMERA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 155,
+      "varNombres": "CAROLINA",
+      "varApellidos": "SAUCEDO CORREA",
+      "varIdentificacion": "",
+      "varEspecialidad": "",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 281,
+      "varNombres": "CAROLINA",
+      "varApellidos": "RODRIGUEZ",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 317,
+      "varNombres": "CESAR",
+      "varApellidos": "OBANDO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 350,
+      "varNombres": "CESAR",
+      "varApellidos": "CRUZ",
+      "varIdentificacion": null,
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 242,
+      "varNombres": "CHARLES",
+      "varApellidos": "ENRIQUEZ",
+      "varIdentificacion": "16 598 784",
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 291,
+      "varNombres": "CIRO",
+      "varApellidos": "LIBERATO RAMON",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 229,
+      "varNombres": "CLAUDIA",
+      "varApellidos": "GONZALEZ",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 21,
+      "varNombres": "CLAUDIA ZULEMA",
+      "varApellidos": "CRUZ RINCON",
+      "varIdentificacion": "",
+      "varEspecialidad": "ginecologia-obstetricia",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 341,
+      "varNombres": "CLINICA INTERPLASTICA",
+      "varApellidos": "SAS",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 358,
+      "varNombres": "CONEXION",
+      "varApellidos": "SALUD IPS",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 295,
+      "varNombres": "CONSUELO",
+      "varApellidos": "RESTREPO DE REVETTO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 328,
+      "varNombres": "CORPORACIÓN",
+      "varApellidos": "CLS",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 330,
+      "varNombres": "COSMITET",
+      "varApellidos": "FERROS",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 232,
+      "varNombres": "CRISTIAN",
+      "varApellidos": "YEPES",
+      "varIdentificacion": "113 061 0720",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 287,
+      "varNombres": "D.EVARISTO",
+      "varApellidos": "RAMOS P.",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 54,
+      "varNombres": "DANIEL",
+      "varApellidos": "RONDEROS DUMIT",
+      "varIdentificacion": "79149503",
+      "varEspecialidad": "gineco-obstetra",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 343,
+      "varNombres": "DANIEL",
+      "varApellidos": "GONZALEZ  RESTREPO",
+      "varIdentificacion": "1144060257",
+      "varEspecialidad": "PEDIATRIA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 138,
+      "varNombres": "DANILO",
+      "varApellidos": "CAMPO",
+      "varIdentificacion": "14434880",
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 164,
+      "varNombres": "DARIO",
+      "varApellidos": "MENESES",
+      "varIdentificacion": "16667779",
+      "varEspecialidad": "GINECOLOGO",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 354,
+      "varNombres": "DARIO",
+      "varApellidos": "COBO",
+      "varIdentificacion": null,
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 101,
+      "varNombres": "DEISY",
+      "varApellidos": "TUQUERRES",
+      "varIdentificacion": "25479965",
+      "varEspecialidad": "ENFERMERA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 221,
+      "varNombres": "DEYSI VIVIANA",
+      "varApellidos": "MELO DIAZ",
+      "varIdentificacion": "114 817 194",
+      "varEspecialidad": "ENFERMERA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 88,
+      "varNombres": "DIANA",
+      "varApellidos": "HENAO",
+      "varIdentificacion": "66900379",
+      "varEspecialidad": "SEXOLOGA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 321,
+      "varNombres": "DIANA",
+      "varApellidos": "BETANCOURTH",
+      "varIdentificacion": null,
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 347,
+      "varNombres": "DIANA",
+      "varApellidos": "TRUJILLO",
+      "varIdentificacion": null,
+      "varEspecialidad": "GINECOLOGIA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 19,
+      "varNombres": "DIANA CARMIÑA",
+      "varApellidos": "SOLORZANO GARAVITO",
+      "varIdentificacion": "51 855 967",
+      "varEspecialidad": "ginecologia colposcopia",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 176,
+      "varNombres": "DIEGO",
+      "varApellidos": "CORDOBA",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 185,
+      "varNombres": "DIEGO",
+      "varApellidos": "ACOSTA",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 186,
+      "varNombres": "DIEGO",
+      "varApellidos": "ACOSTA",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 225,
+      "varNombres": "DIEGO",
+      "varApellidos": "SARMIENTO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 292,
+      "varNombres": "DIEGO",
+      "varApellidos": "GARCIA",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 263,
+      "varNombres": "DIEGO F ",
+      "varApellidos": "ESCOBAR G.",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 202,
+      "varNombres": "DOCTOR",
+      "varApellidos": "REINA",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 305,
+      "varNombres": "DORA ",
+      "varApellidos": "CANGURO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 103,
+      "varNombres": "DORA LILIA",
+      "varApellidos": "MUELAS",
+      "varIdentificacion": "35683176",
+      "varEspecialidad": "ENFERMERA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 331,
+      "varNombres": "ECOPETROL",
+      "varApellidos": "SA",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 125,
+      "varNombres": "EDER",
+      "varApellidos": "VILLAMARIN",
+      "varIdentificacion": "",
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 112,
+      "varNombres": "EDGAR",
+      "varApellidos": "CANTILLO",
+      "varIdentificacion": "6078375",
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 201,
+      "varNombres": "EDUARDO",
+      "varApellidos": "PUENTES CAÑON",
+      "varIdentificacion": "16.673.768",
+      "varEspecialidad": "GINECOLOGO",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 290,
+      "varNombres": "EDUARDO",
+      "varApellidos": "OTERO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 345,
+      "varNombres": "EDWIN",
+      "varApellidos": "PARDO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 147,
+      "varNombres": "ELIANA",
+      "varApellidos": "MERCADO",
+      "varIdentificacion": "291098982",
+      "varEspecialidad": "GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 4,
+      "varNombres": "ELIZABETH",
+      "varApellidos": "ORDOÑEZ",
+      "varIdentificacion": null,
+      "varEspecialidad": "TERAPIA RESPIRATORIA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 268,
+      "varNombres": "ELIZABETH",
+      "varApellidos": "PAUKER DIAZ",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 156,
+      "varNombres": "EMILIO",
+      "varApellidos": "RENDON",
+      "varIdentificacion": "",
+      "varEspecialidad": "",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 338,
+      "varNombres": "ENLACES Y SOLUCIONES PROFESIONALES",
+      "varApellidos": "S.A.S",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 41,
+      "varNombres": "ERMILSOL",
+      "varApellidos": "LEAL CARDOZO",
+      "varIdentificacion": "14431085",
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 62,
+      "varNombres": "ESTHER JULIA",
+      "varApellidos": "GUTIERREZ BERON",
+      "varIdentificacion": "",
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 195,
+      "varNombres": "Fanny",
+      "varApellidos": "Rayo Martinez",
+      "varIdentificacion": "31 980 017",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 29,
+      "varNombres": "FERNANDO",
+      "varApellidos": "ZULUAGA ARISTIZABAL",
+      "varIdentificacion": "",
+      "varEspecialidad": "gineco-obstetra",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 132,
+      "varNombres": "FERNANDO MOTTA MAFLA",
+      "varApellidos": "MOTTA MAFLA",
+      "varIdentificacion": "16632249",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 212,
+      "varNombres": "FERNEY",
+      "varApellidos": "CAN",
+      "varIdentificacion": "94 541 641",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 351,
+      "varNombres": "FOMAG",
+      "varApellidos": "MAGISTERIO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 135,
+      "varNombres": "FRANKLIN",
+      "varApellidos": "CHAMAT",
+      "varIdentificacion": "1583866",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 141,
+      "varNombres": "FRANKLIN",
+      "varApellidos": "MAFLA SANTA",
+      "varIdentificacion": "76043756",
+      "varEspecialidad": "GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 209,
+      "varNombres": "FRANKLYN",
+      "varApellidos": "MAFLA SANTA",
+      "varIdentificacion": "76 043 756",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 228,
+      "varNombres": "FRANKLYN",
+      "varApellidos": "CHAMAT GUTIERREZ",
+      "varIdentificacion": "1 583.866",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 57,
+      "varNombres": "FREDDY",
+      "varApellidos": "BRICEÑO MENDEZ",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 207,
+      "varNombres": "FREDY",
+      "varApellidos": "IMBACHI FERNANDEZ",
+      "varIdentificacion": "10 541 520",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 180,
+      "varNombres": "GABRIEL",
+      "varApellidos": "TELLEZ",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 65,
+      "varNombres": "GLADYS HELENA",
+      "varApellidos": "CAICEDO BAUTISTA",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 235,
+      "varNombres": "GLORIA",
+      "varApellidos": "VIAFARA",
+      "varIdentificacion": "31 871 873",
+      "varEspecialidad": "GINECOLOGO",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 20,
+      "varNombres": "GLORIA AMPARO",
+      "varApellidos": "VIAFARA TORRES",
+      "varIdentificacion": "",
+      "varEspecialidad": "gineco-obstetra",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 286,
+      "varNombres": "GUILLERMO",
+      "varApellidos": "BARRIOS",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 32,
+      "varNombres": "GUILLERMO ALBERTO",
+      "varApellidos": "GARRIDO",
+      "varIdentificacion": "",
+      "varEspecialidad": "neumologo",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 133,
+      "varNombres": "GUSTAVO",
+      "varApellidos": "VON ROSEN",
+      "varIdentificacion": "16470775",
+      "varEspecialidad": "GINECOLOGO",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 1,
+      "varNombres": "GUSTAVO ADOLFO",
+      "varApellidos": "ORDOÑEZ ARANA",
+      "varIdentificacion": "16705068",
+      "varEspecialidad": "NEUMOLOGIA PEDIATRICA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 130,
+      "varNombres": "HAROLD",
+      "varApellidos": "LOPEZ GONZALEZ",
+      "varIdentificacion": "6184918",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 231,
+      "varNombres": "HECTOR",
+      "varApellidos": "MONTAÑO",
+      "varIdentificacion": "4 617 724",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 10,
+      "varNombres": "HECTOR HUMBERTO",
+      "varApellidos": "ORTIZ",
+      "varIdentificacion": "16647049",
+      "varEspecialidad": "PEDIATRIA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 142,
+      "varNombres": "HERNAN",
+      "varApellidos": "DORADO",
+      "varIdentificacion": "4627653",
+      "varEspecialidad": "GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 214,
+      "varNombres": "HERNAN",
+      "varApellidos": "YEPES",
+      "varIdentificacion": "16 652 957",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 38,
+      "varNombres": "HERNANDO",
+      "varApellidos": "NAVARRO VARON",
+      "varIdentificacion": "",
+      "varEspecialidad": "gineco-obstetra",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 213,
+      "varNombres": "HERNANDO",
+      "varApellidos": "JARAMILLO",
+      "varIdentificacion": "14 957 306",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 288,
+      "varNombres": "HERNANDO",
+      "varApellidos": "NAVARRO NEWBALL",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 289,
+      "varNombres": "HERNANDO",
+      "varApellidos": "NAVARRO NEWBALL",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 157,
+      "varNombres": "HILDA PATRICIA",
+      "varApellidos": "REYES",
+      "varIdentificacion": "",
+      "varEspecialidad": "",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 198,
+      "varNombres": "HOOVER ORLANDO",
+      "varApellidos": "CANAVAL E",
+      "varIdentificacion": "19.450.598",
+      "varEspecialidad": "GINECOLOGO",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 108,
+      "varNombres": "HUGO JAVIER",
+      "varApellidos": "BUITRAGO",
+      "varIdentificacion": "16356852",
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 226,
+      "varNombres": "HUMBERTO",
+      "varApellidos": "VASQUEZ GUTIERREZ",
+      "varIdentificacion": "14 994 853",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 227,
+      "varNombres": "HUMBERTO",
+      "varApellidos": "VASQUEZ GUTIERREZ",
+      "varIdentificacion": "14 994 853",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 348,
+      "varNombres": "HUMBERTO",
+      "varApellidos": "ORTIZ",
+      "varIdentificacion": null,
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 336,
+      "varNombres": "IPS",
+      "varApellidos": "SANTA CLARA",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 143,
+      "varNombres": "IVAN",
+      "varApellidos": "BALANTA",
+      "varIdentificacion": "10740954",
+      "varEspecialidad": "GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 110,
+      "varNombres": "IVANIA",
+      "varApellidos": "CORDOBA",
+      "varIdentificacion": "66981756",
+      "varEspecialidad": "ENFERMERA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 220,
+      "varNombres": "IVANY",
+      "varApellidos": "POPÓ TRUJILLO",
+      "varIdentificacion": "31 877 739",
+      "varEspecialidad": "ENFERMERA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 116,
+      "varNombres": "IVO SILJIC",
+      "varApellidos": "BILICIC",
+      "varIdentificacion": "94397597",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 121,
+      "varNombres": "JAIME",
+      "varApellidos": "ESCANDON",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 163,
+      "varNombres": "JAIME",
+      "varApellidos": "ORREGO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 246,
+      "varNombres": "JAIME",
+      "varApellidos": "GONZALEZ",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 16,
+      "varNombres": "JAIME ALBERTO",
+      "varApellidos": "BASTIDAS ROSERO",
+      "varIdentificacion": "",
+      "varEspecialidad": "pediatra neonatologo",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 258,
+      "varNombres": "JAIME GERMAN",
+      "varApellidos": "GONZALEZ LOZANO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 58,
+      "varNombres": "JAIME HUMBERTO",
+      "varApellidos": "LOZANO PINEDA",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 260,
+      "varNombres": "JAIRO M.",
+      "varApellidos": "GUERRERO VASQUEZ",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 22,
+      "varNombres": "JAIRO MIGUEL",
+      "varApellidos": "GUERRERO",
+      "varIdentificacion": "12967809",
+      "varEspecialidad": "pediatra",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 153,
+      "varNombres": "JANETH",
+      "varApellidos": "JARAMILLO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 9,
+      "varNombres": "JAVIER",
+      "varApellidos": "BOTERO CALDERON",
+      "varIdentificacion": null,
+      "varEspecialidad": "PEDIATRA NEONATOLOGO",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 36,
+      "varNombres": "JAVIER",
+      "varApellidos": "BURBANO LUNA",
+      "varIdentificacion": "",
+      "varEspecialidad": "gineco-obstetra",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 83,
+      "varNombres": "JAVIER",
+      "varApellidos": "TORRES MUÑOZ",
+      "varIdentificacion": "16655330",
+      "varEspecialidad": "PEDIATRA  NEONATOLOGO",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 182,
+      "varNombres": "JAVIER",
+      "varApellidos": "CRIALES",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 187,
+      "varNombres": "JAVIER ",
+      "varApellidos": "VELASCO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 196,
+      "varNombres": "JAVIER",
+      "varApellidos": "CRIALES",
+      "varIdentificacion": "16.675.612",
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 236,
+      "varNombres": "JAVIER",
+      "varApellidos": "VICTORIA",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 31,
+      "varNombres": "JESUS ALBERTO",
+      "varApellidos": "VALENCIA VALDERRUTEN",
+      "varIdentificacion": "16745618",
+      "varEspecialidad": "gineco-obstetra",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 129,
+      "varNombres": "JESUS MARIA",
+      "varApellidos": "LOAIZA",
+      "varIdentificacion": "6095324",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 161,
+      "varNombres": "JHON JAIRO",
+      "varApellidos": "GOMEZ",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 51,
+      "varNombres": "JHONY ALFREDO",
+      "varApellidos": "ZUÑIGA",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 237,
+      "varNombres": "JOHN PAUL",
+      "varApellidos": "ALVARADO",
+      "varIdentificacion": "72 192 742",
+      "varEspecialidad": "GINECOLOGO",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 349,
+      "varNombres": "JOR",
+      "varApellidos": "ORDONEZ",
+      "varIdentificacion": null,
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 13,
+      "varNombres": "JORGE",
+      "varApellidos": "MEJIA LOPEZ",
+      "varIdentificacion": "14994362",
+      "varEspecialidad": "PEDIATRA ALERGISTA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 134,
+      "varNombres": "JORGE",
+      "varApellidos": "ESCOBAR",
+      "varIdentificacion": "16604492",
+      "varEspecialidad": "GINECOLOGO",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 146,
+      "varNombres": "JORGE",
+      "varApellidos": "LOZANO ALARCON",
+      "varIdentificacion": "10516428",
+      "varEspecialidad": "GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 300,
+      "varNombres": "JORGE",
+      "varApellidos": "ACOSTA M.",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 346,
+      "varNombres": "JORGE",
+      "varApellidos": "MEJIA",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 222,
+      "varNombres": "JORGE ALBERTO",
+      "varApellidos": "HOYOS HOYOS",
+      "varIdentificacion": "17 085 896",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 247,
+      "varNombres": "JORGE ALBERTO",
+      "varApellidos": "VELEZ  B",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 66,
+      "varNombres": "JORGE EDUARDO",
+      "varApellidos": "SAA MADRIÑAN",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 89,
+      "varNombres": "JORGE ENRIQUE",
+      "varApellidos": "ENCIZO",
+      "varIdentificacion": "19217085",
+      "varEspecialidad": "GINECOLOGO",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 56,
+      "varNombres": "JORGE RICARDO",
+      "varApellidos": "PAREDES AGUIRRE",
+      "varIdentificacion": "",
+      "varEspecialidad": "gineco-obstetra",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 334,
+      "varNombres": "JORNADA",
+      "varApellidos": "GERS",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 335,
+      "varNombres": "JORNADA",
+      "varApellidos": "GERS",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 337,
+      "varNombres": "JORNADA",
+      "varApellidos": "UNIVALLE",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 342,
+      "varNombres": "JORNADA",
+      "varApellidos": "IMPADOC",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 252,
+      "varNombres": "JOSE",
+      "varApellidos": "OÑATE MILLAN",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 269,
+      "varNombres": "JOSE",
+      "varApellidos": "ORDUS",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 302,
+      "varNombres": "JOSE ANTONIO",
+      "varApellidos": "RUIZ DE LOS RIOS",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 3,
+      "varNombres": "JOSE JOAQUIN",
+      "varApellidos": "LAMBIS",
+      "varIdentificacion": "",
+      "varEspecialidad": "NEUMOLOGIA PEDIATRICA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 118,
+      "varNombres": "JOSE LUIS",
+      "varApellidos": "SALINAS",
+      "varIdentificacion": "16749671",
+      "varEspecialidad": "GINECOLOGO",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 30,
+      "varNombres": "JUAN CARLOS",
+      "varApellidos": "BERON VENTINILLA",
+      "varIdentificacion": "",
+      "varEspecialidad": "gineco-obstetra",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 49,
+      "varNombres": "JUAN CARLOS",
+      "varApellidos": "POSADA GAVIRIA",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 64,
+      "varNombres": "JUAN CARLOS",
+      "varApellidos": "RENGIFO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 140,
+      "varNombres": "JUAN CARLOS",
+      "varApellidos": "ARIAS",
+      "varIdentificacion": "91176498",
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 150,
+      "varNombres": "JUAN CARLOS",
+      "varApellidos": "ROJAS",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 170,
+      "varNombres": "JUAN MANUEL",
+      "varApellidos": "PEREZ",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 245,
+      "varNombres": "JUAN MANUEL",
+      "varApellidos": "PEREZ",
+      "varIdentificacion": "19360976",
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 264,
+      "varNombres": "JUAN PABLO",
+      "varApellidos": "QUINTERO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 278,
+      "varNombres": "JUAN PABLO",
+      "varApellidos": "CASTELBLANCO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 298,
+      "varNombres": "JUAN PABLO",
+      "varApellidos": "SUSSO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 344,
+      "varNombres": "JUAN PABLO",
+      "varApellidos": "ROJAS  HERNANDEZ",
+      "varIdentificacion": "7733362",
+      "varEspecialidad": "PEDIATRA INFECTOLOGO",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 219,
+      "varNombres": "JUANCARLOS ",
+      "varApellidos": "AGUDELO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 249,
+      "varNombres": "JULIA ELENA",
+      "varApellidos": "MARTINEZ",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 193,
+      "varNombres": "JULIO CESAR",
+      "varApellidos": "OBANDO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 261,
+      "varNombres": "JULIO CESAR",
+      "varApellidos": "HOOKER",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 279,
+      "varNombres": "JULIO CESAR",
+      "varApellidos": "REINA",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 248,
+      "varNombres": "JULIO E.",
+      "varApellidos": "GARZON A.",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 165,
+      "varNombres": "KATHERINE",
+      "varApellidos": "VALDERRAMA",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 174,
+      "varNombres": "KELLY",
+      "varApellidos": "BONILLA",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 314,
+      "varNombres": "LAURA",
+      "varApellidos": "MACHADO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 356,
+      "varNombres": "LAUREN",
+      "varApellidos": "CHARRIA",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 115,
+      "varNombres": "LEILA",
+      "varApellidos": "MORENO",
+      "varIdentificacion": "66857907",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 280,
+      "varNombres": "LEINETH",
+      "varApellidos": "VARGAS",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 218,
+      "varNombres": "LEON ALBERTO",
+      "varApellidos": "MANRIQUE MUÑOZ",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 109,
+      "varNombres": "LIBARDO",
+      "varApellidos": "ASTAIZA",
+      "varIdentificacion": "16356852",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 104,
+      "varNombres": "LIDA BETY",
+      "varApellidos": "URRESTE",
+      "varIdentificacion": "31271678",
+      "varEspecialidad": "ENFERMERA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 339,
+      "varNombres": "LIGA COLOMBIANA",
+      "varApellidos": "CONTRA EL CANCER",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 173,
+      "varNombres": "LIGIA ",
+      "varApellidos": "DELGADO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 52,
+      "varNombres": "LILIANA",
+      "varApellidos": "MARTINEZ LIBREROS",
+      "varIdentificacion": "31862470",
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 205,
+      "varNombres": "LILIANA",
+      "varApellidos": "SANCHEZ CHAVEZ",
+      "varIdentificacion": "31 909 252",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 326,
+      "varNombres": "LINA MARIA",
+      "varApellidos": "GIRALDO",
+      "varIdentificacion": null,
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 301,
+      "varNombres": "LUIS ALBERTO",
+      "varApellidos": "SALINAS",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 293,
+      "varNombres": "LUIS ANDRES",
+      "varApellidos": "RIASCO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 285,
+      "varNombres": "LUIS CARLOS",
+      "varApellidos": "HINCAPIE",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 8,
+      "varNombres": "LUIS EDUARDO",
+      "varApellidos": "BOTERO",
+      "varIdentificacion": "13436672",
+      "varEspecialidad": "PEDIATRIA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 136,
+      "varNombres": "LUIS EMILIO",
+      "varApellidos": "MARTINEZ",
+      "varIdentificacion": "6375009",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 311,
+      "varNombres": "LUIS FELIPE",
+      "varApellidos": "ESTRADA B.",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 267,
+      "varNombres": "LUIS FERNANDO",
+      "varApellidos": "MEJIA",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 251,
+      "varNombres": "LUIS MIGUEL",
+      "varApellidos": "BENITEZ",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 100,
+      "varNombres": "LUZ ANGELA",
+      "varApellidos": "BARONA",
+      "varIdentificacion": "31446853",
+      "varEspecialidad": "ENFERMERA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 145,
+      "varNombres": "LUZ MARINA",
+      "varApellidos": "SALAZAR",
+      "varIdentificacion": "31891032",
+      "varEspecialidad": "GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 175,
+      "varNombres": "LUZ NELLY",
+      "varApellidos": "TINJACA",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 93,
+      "varNombres": "MAGALY",
+      "varApellidos": "VIVEROS",
+      "varIdentificacion": "27115668",
+      "varEspecialidad": "ENFERMERA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 200,
+      "varNombres": "MANUEL ANTONIO",
+      "varApellidos": "LOPEZ",
+      "varIdentificacion": "14.960.842",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 5,
+      "varNombres": "MARCO ANTONIO",
+      "varApellidos": "REYES",
+      "varIdentificacion": "53927",
+      "varEspecialidad": "PEDIATRA ALERGISTA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 297,
+      "varNombres": "MARCO T",
+      "varApellidos": "BUELVAS",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 217,
+      "varNombres": "MARGARITA",
+      "varApellidos": "BELTRAN IDROBO",
+      "varIdentificacion": "31 628 699",
+      "varEspecialidad": "ENFERMERA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 308,
+      "varNombres": "MARGARITA",
+      "varApellidos": "MARTES ",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 309,
+      "varNombres": "MARGARITA ",
+      "varApellidos": "MENDEZ NAVARRO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 310,
+      "varNombres": "MARGARITA ",
+      "varApellidos": "MENDEZ NAVARRO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 352,
+      "varNombres": "MARIA  FERNANDA",
+      "varApellidos": "MARIN",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 324,
+      "varNombres": "MARIA ALEJANDRA",
+      "varApellidos": "PALMA",
+      "varIdentificacion": null,
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 238,
+      "varNombres": "MARIA CAROLINA",
+      "varApellidos": "BARONA",
+      "varIdentificacion": "38 668 142",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 127,
+      "varNombres": "MARIA DEL PILAR",
+      "varApellidos": "CIFUENTES GARCIA",
+      "varIdentificacion": "66766984",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 24,
+      "varNombres": "MARIA FERNANDA",
+      "varApellidos": "MARIN BONILLA",
+      "varIdentificacion": "31869848",
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 211,
+      "varNombres": "MARIA FERNANDA",
+      "varApellidos": "CHAVEZ CALLE",
+      "varIdentificacion": "66 978 916",
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 190,
+      "varNombres": "MARIA ISABEL",
+      "varApellidos": "LOZANO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 191,
+      "varNombres": "MARIA ISABEL",
+      "varApellidos": "LOZANO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 296,
+      "varNombres": "MARIA ISABEL",
+      "varApellidos": "USCHER",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 340,
+      "varNombres": "María Isabel Portillo",
+      "varApellidos": "SAS",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 265,
+      "varNombres": "MARIA MERCEDES",
+      "varApellidos": "GOMEZ",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 271,
+      "varNombres": "MARIA PATRICIA",
+      "varApellidos": "RINCON",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 216,
+      "varNombres": "MARIA VALENTINA",
+      "varApellidos": "MUÑOZ",
+      "varIdentificacion": "30 236 417",
+      "varEspecialidad": "ENFERMERA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 250,
+      "varNombres": "MARICELA",
+      "varApellidos": "GARCIA",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 357,
+      "varNombres": "MARIO ALEJANDRO",
+      "varApellidos": "MULETT",
+      "varIdentificacion": "940501362",
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 151,
+      "varNombres": "MARIO ANDRES",
+      "varApellidos": "SALDARRIAGA",
+      "varIdentificacion": "14624970",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 81,
+      "varNombres": "MARTHA CECILIA",
+      "varApellidos": "CAICEDO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 82,
+      "varNombres": "MARTHA INES",
+      "varApellidos": "CAICEDO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 102,
+      "varNombres": "MARTHA LUCIA",
+      "varApellidos": "BAENA",
+      "varIdentificacion": "31858349",
+      "varEspecialidad": "ENFERMERA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 282,
+      "varNombres": "Medardo",
+      "varApellidos": "Rosales",
+      "varIdentificacion": "",
+      "varEspecialidad": "",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 172,
+      "varNombres": "MIGUEL",
+      "varApellidos": "KORGI",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 241,
+      "varNombres": "MIGUEL",
+      "varApellidos": "QUINTERO",
+      "varIdentificacion": "77 176 277",
+      "varEspecialidad": "GINECOLOGO",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 48,
+      "varNombres": "MIGUEL ANGEL",
+      "varApellidos": "OSORIO RUIZ",
+      "varIdentificacion": "70118953",
+      "varEspecialidad": "pediatra neonatologo",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 95,
+      "varNombres": "MILENA",
+      "varApellidos": "BELTRAN",
+      "varIdentificacion": "29110167",
+      "varEspecialidad": "ENFERMERA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 37,
+      "varNombres": "MILTON CESAR",
+      "varApellidos": "GOMEZ GOMEZ",
+      "varIdentificacion": "",
+      "varEspecialidad": "gineco-obstetra",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 277,
+      "varNombres": "MYRIAM ELCY",
+      "varApellidos": "ROJAS M.",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 223,
+      "varNombres": "MYRIAM ELENA",
+      "varApellidos": "ZORRILLA",
+      "varIdentificacion": "31 282 869",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 322,
+      "varNombres": "NATALIA",
+      "varApellidos": "ALBAN",
+      "varIdentificacion": null,
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 14,
+      "varNombres": "NEDIER",
+      "varApellidos": "PEDRAZA GARCIA",
+      "varIdentificacion": "66705130",
+      "varEspecialidad": "pedriatra Nefrologa",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 204,
+      "varNombres": "NORA ",
+      "varApellidos": "RIANI",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 137,
+      "varNombres": "NUBIA",
+      "varApellidos": "SAAVEDRA",
+      "varIdentificacion": "29280873",
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 113,
+      "varNombres": "OLMEDO",
+      "varApellidos": "LOPEZ",
+      "varIdentificacion": "17988",
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 128,
+      "varNombres": "OSCAR",
+      "varApellidos": "GONZALEZ",
+      "varIdentificacion": "16482664",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 304,
+      "varNombres": "OSCAR ",
+      "varApellidos": "GONZALEZ RIASCOS",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 91,
+      "varNombres": "OSCAR ALFREDO",
+      "varApellidos": "MEJIA",
+      "varIdentificacion": "16637608",
+      "varEspecialidad": "GINECOLOGO",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 98,
+      "varNombres": "OSWALDO",
+      "varApellidos": "FRANCO LARA",
+      "varIdentificacion": "16584266",
+      "varEspecialidad": "MEDICO FAMILIAR",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 7,
+      "varNombres": "OTTO  CALDERON",
+      "varApellidos": "CALDERON",
+      "varIdentificacion": null,
+      "varEspecialidad": "GASTROENTEROLOGO  PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 149,
+      "varNombres": "PATRICIA",
+      "varApellidos": "CUBILLOS",
+      "varIdentificacion": "31237972",
+      "varEspecialidad": "GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 158,
+      "varNombres": "PATRICIA",
+      "varApellidos": "CEREZO",
+      "varIdentificacion": "",
+      "varEspecialidad": "",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 171,
+      "varNombres": "PATRICIA",
+      "varApellidos": "MONTES",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 199,
+      "varNombres": "PATRICIA",
+      "varApellidos": "RESTREPO ARISTIZABAL",
+      "varIdentificacion": "34.545.092",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 208,
+      "varNombres": "PATRICIA",
+      "varApellidos": "TENORIO CARVAJAL",
+      "varIdentificacion": "31 296 601",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 270,
+      "varNombres": "PATRICIA",
+      "varApellidos": "GUZMAN",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 325,
+      "varNombres": "PATRICIA",
+      "varApellidos": "RINCON",
+      "varIdentificacion": null,
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 189,
+      "varNombres": "PEDRO",
+      "varApellidos": "BRAVO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 144,
+      "varNombres": "PIEDAD",
+      "varApellidos": "ORTIZ",
+      "varIdentificacion": "312766261",
+      "varEspecialidad": "GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 12,
+      "varNombres": "PIO",
+      "varApellidos": "LOPEZ LOPEZ",
+      "varIdentificacion": "14966151",
+      "varEspecialidad": "infectologo pediatra",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 283,
+      "varNombres": "POLOINGSA",
+      "varApellidos": "LTDA",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 239,
+      "varNombres": "RAFAEL",
+      "varApellidos": "PEREZ ARAÚJO",
+      "varIdentificacion": "2 884 452",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 273,
+      "varNombres": "RAUL",
+      "varApellidos": "CORRAL",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 274,
+      "varNombres": "RAUL",
+      "varApellidos": "CORRAL",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 327,
+      "varNombres": "RECIEN NACIDOS",
+      "varApellidos": "CLINICAS",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 329,
+      "varNombres": "RECUPERAR",
+      "varApellidos": "S.A.S",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 114,
+      "varNombres": "REINALDO",
+      "varApellidos": "AGUAYO",
+      "varIdentificacion": "2649016",
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 40,
+      "varNombres": "REYNALDO",
+      "varApellidos": "MIRANDA PERTUZ",
+      "varIdentificacion": "839440",
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 90,
+      "varNombres": "RICARDO",
+      "varApellidos": "MARTINEZ",
+      "varIdentificacion": "16621155",
+      "varEspecialidad": "GINECOLOGO",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 99,
+      "varNombres": "RICARDO",
+      "varApellidos": "REYES",
+      "varIdentificacion": "14969352",
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 184,
+      "varNombres": "RICARDO",
+      "varApellidos": "PAREDES",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 259,
+      "varNombres": "RICARDO",
+      "varApellidos": "MURGAS",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 179,
+      "varNombres": "RICARDO LEON",
+      "varApellidos": "BEJARANO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 294,
+      "varNombres": "RIGOBERTO",
+      "varApellidos": "GOMEZ",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 94,
+      "varNombres": "ROSMERY",
+      "varApellidos": "ESCOBAR",
+      "varIdentificacion": "31422306",
+      "varEspecialidad": "ENFERMERA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 323,
+      "varNombres": "SANDRA",
+      "varApellidos": "ZAMORA",
+      "varIdentificacion": null,
+      "varEspecialidad": "PEDIATRA HOMEOPATA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 233,
+      "varNombres": "SAUL",
+      "varApellidos": "AGUIRRE GIRALDO",
+      "varIdentificacion": "94 506 393",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 210,
+      "varNombres": "SAULO",
+      "varApellidos": "ILLERA SARRIA",
+      "varIdentificacion": "10 529 022",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 306,
+      "varNombres": "SAULO",
+      "varApellidos": "GRU",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 275,
+      "varNombres": "SERGIO A",
+      "varApellidos": "CANCELADO J.",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 313,
+      "varNombres": "SILVANA",
+      "varApellidos": "PANTOJA",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 240,
+      "varNombres": "SINDY LORENA",
+      "varApellidos": "MAQUILON",
+      "varIdentificacion": "1130 635 375",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 96,
+      "varNombres": "SONIA",
+      "varApellidos": "KAFURY",
+      "varIdentificacion": "25264590",
+      "varEspecialidad": "GINECOLOGA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 192,
+      "varNombres": "TERESA",
+      "varApellidos": "GOMEZ",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 2,
+      "varNombres": "VICTORIA EUGENIA",
+      "varApellidos": "ACUÑA SARAVIA",
+      "varIdentificacion": "34551549",
+      "varEspecialidad": "NEUMOLOGIA PEDIATRICA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 284,
+      "varNombres": "VIVIANA",
+      "varApellidos": "MARQUEZ",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 139,
+      "varNombres": "WILLIAM TERAN",
+      "varApellidos": "TERAN",
+      "varIdentificacion": "10545832",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 319,
+      "varNombres": "XIMENA",
+      "varApellidos": "CORDOBA",
+      "varIdentificacion": null,
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 353,
+      "varNombres": "YASMIN ANTRID",
+      "varApellidos": "RODRIGUEZ",
+      "varIdentificacion": null,
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 266,
+      "varNombres": "YENNIFER ADRIANA",
+      "varApellidos": "ROJAS ROMERO",
+      "varIdentificacion": null,
+      "varEspecialidad": null,
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 111,
+      "varNombres": "YOHANA",
+      "varApellidos": "NUÑEZ",
+      "varIdentificacion": "66981756",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 34,
+      "varNombres": "YOLANDA",
+      "varApellidos": "CAICEDO SANDOBAL",
+      "varIdentificacion": "38943837",
+      "varEspecialidad": "infectologo pediatra",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 206,
+      "varNombres": "ZEUDY",
+      "varApellidos": "RODRIGUEZ PEDRAZA",
+      "varIdentificacion": "45 765 673",
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 1
+    },
+    {
+      "iIdMedico": 46,
+      "varNombres": "ADOLFO",
+      "varApellidos": "VERA",
+      "varIdentificacion": "",
+      "varEspecialidad": ".",
+      "bActivo": 0
+    },
+    {
+      "iIdMedico": 105,
+      "varNombres": "ADRIANA",
+      "varApellidos": "BOHIGAS",
+      "varIdentificacion": "41464858",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 0
+    },
+    {
+      "iIdMedico": 60,
+      "varNombres": "ALEJANDRO",
+      "varApellidos": "AGUDELO AYERBE",
+      "varIdentificacion": "",
+      "varEspecialidad": "",
+      "bActivo": 0
+    },
+    {
+      "iIdMedico": 61,
+      "varNombres": "ALEXANDRA",
+      "varApellidos": "GUARIN NARVAEZ",
+      "varIdentificacion": "",
+      "varEspecialidad": "",
+      "bActivo": 0
+    },
+    {
+      "iIdMedico": 234,
+      "varNombres": "ANA CECILIA",
+      "varApellidos": "KAFURY GOETA",
+      "varIdentificacion": "31 898321",
+      "varEspecialidad": "GINECOLOGO",
+      "bActivo": 0
+    },
+    {
+      "iIdMedico": 59,
+      "varNombres": "ANDRES JULIAN",
+      "varApellidos": "HOYOS QUIJANO",
+      "varIdentificacion": "",
+      "varEspecialidad": "",
+      "bActivo": 0
+    },
+    {
+      "iIdMedico": 42,
+      "varNombres": "DIANA",
+      "varApellidos": "LEYES CASTRO",
+      "varIdentificacion": "",
+      "varEspecialidad": "",
+      "bActivo": 0
+    },
+    {
+      "iIdMedico": 215,
+      "varNombres": "DIANA CARMIÑA",
+      "varApellidos": "SOLORZANO",
+      "varIdentificacion": "51 855 967",
+      "varEspecialidad": "GINECOLOGO",
+      "bActivo": 0
+    },
+    {
+      "iIdMedico": 11,
+      "varNombres": "DIEGO MAURICIO",
+      "varApellidos": "GOMEZ RAMIREZ",
+      "varIdentificacion": "",
+      "varEspecialidad": "GASTROENTEROLOGIA",
+      "bActivo": 0
+    },
+    {
+      "iIdMedico": 45,
+      "varNombres": "ERNESTO LEON",
+      "varApellidos": "VALLEJO MONDRAGON",
+      "varIdentificacion": "",
+      "varEspecialidad": "",
+      "bActivo": 0
+    },
+    {
+      "iIdMedico": 77,
+      "varNombres": "GUSTAVO IVAN",
+      "varApellidos": "VARGAS GALAN",
+      "varIdentificacion": "",
+      "varEspecialidad": "",
+      "bActivo": 0
+    },
+    {
+      "iIdMedico": 50,
+      "varNombres": "HUGO HERNAN",
+      "varApellidos": "ZAPATA",
+      "varIdentificacion": "",
+      "varEspecialidad": "",
+      "bActivo": 0
+    },
+    {
+      "iIdMedico": 17,
+      "varNombres": "JAVIER IVAN",
+      "varApellidos": "VELASCO GARCIA",
+      "varIdentificacion": "",
+      "varEspecialidad": "pediatra",
+      "bActivo": 0
+    },
+    {
+      "iIdMedico": 73,
+      "varNombres": "JORGE ENRIQUE",
+      "varApellidos": "ENCISO",
+      "varIdentificacion": "",
+      "varEspecialidad": "",
+      "bActivo": 0
+    },
+    {
+      "iIdMedico": 68,
+      "varNombres": "JOSE MANUEL",
+      "varApellidos": "LARRAÑAGA ECHEVERRY",
+      "varIdentificacion": "",
+      "varEspecialidad": "",
+      "bActivo": 0
+    },
+    {
+      "iIdMedico": 63,
+      "varNombres": "JOSE ROBERTO",
+      "varApellidos": "JARAMILLO",
+      "varIdentificacion": "",
+      "varEspecialidad": "",
+      "bActivo": 0
+    },
+    {
+      "iIdMedico": 15,
+      "varNombres": "JUAN CARLOS",
+      "varApellidos": "AGUDELO ORDOÑEZ",
+      "varIdentificacion": "76309916",
+      "varEspecialidad": "PEDIATRA",
+      "bActivo": 0
+    },
+    {
+      "iIdMedico": 70,
+      "varNombres": "JULIA ELENA",
+      "varApellidos": "MARTINEZ GAYON",
+      "varIdentificacion": "",
+      "varEspecialidad": "",
+      "bActivo": 0
+    },
+    {
+      "iIdMedico": 47,
+      "varNombres": "LAZARO",
+      "varApellidos": "DIAZ PEREZ",
+      "varIdentificacion": "",
+      "varEspecialidad": "",
+      "bActivo": 0
+    },
+    {
+      "iIdMedico": 27,
+      "varNombres": "LEON ALBERTO",
+      "varApellidos": "MANRIQUE MUÑOZ",
+      "varIdentificacion": "14988303",
+      "varEspecialidad": "pediatra endocrinologo",
+      "bActivo": 0
+    },
+    {
+      "iIdMedico": 69,
+      "varNombres": "MARGARITA MARIA",
+      "varApellidos": "LONDOÑO RINCON",
+      "varIdentificacion": "",
+      "varEspecialidad": "",
+      "bActivo": 0
+    },
+    {
+      "iIdMedico": 74,
+      "varNombres": "MARIA DEL PILAR",
+      "varApellidos": "ESCOBAR MAFLA",
+      "varIdentificacion": "",
+      "varEspecialidad": "",
+      "bActivo": 0
+    },
+    {
+      "iIdMedico": 6,
+      "varNombres": "MARIA MERCEDES",
+      "varApellidos": "NARANJO",
+      "varIdentificacion": "",
+      "varEspecialidad": "GASTROENTEROLOGA PEDIATRA",
+      "bActivo": 0
+    },
+    {
+      "iIdMedico": 55,
+      "varNombres": "MARIA MERCEDES",
+      "varApellidos": "GOMEZ LOPEZ",
+      "varIdentificacion": "",
+      "varEspecialidad": "",
+      "bActivo": 0
+    },
+    {
+      "iIdMedico": 67,
+      "varNombres": "MARIO",
+      "varApellidos": "OSPINA MUÑOZ",
+      "varIdentificacion": "",
+      "varEspecialidad": "",
+      "bActivo": 0
+    },
+    {
+      "iIdMedico": 44,
+      "varNombres": "MARTHA ISABEL",
+      "varApellidos": "CARRASCALGUZMAN",
+      "varIdentificacion": "",
+      "varEspecialidad": "",
+      "bActivo": 0
+    },
+    {
+      "iIdMedico": 72,
+      "varNombres": "OSCAR EDUARDO",
+      "varApellidos": "CAJAS",
+      "varIdentificacion": "",
+      "varEspecialidad": "",
+      "bActivo": 0
+    },
+    {
+      "iIdMedico": 76,
+      "varNombres": "RICARDO PABLO",
+      "varApellidos": "MOSQUERA",
+      "varIdentificacion": "",
+      "varEspecialidad": "",
+      "bActivo": 0
+    },
+    {
+      "iIdMedico": 43,
+      "varNombres": "SANDRA",
+      "varApellidos": "TELLO MOSQUERA",
+      "varIdentificacion": "",
+      "varEspecialidad": "MEDICO GENERAL",
+      "bActivo": 0
+    }
+  ],
+  "enfermeros": [
+    {
+      "iIdEnfermero": 12,
+      "varNombres": "* AUXILIAR",
+      "varApellidos": "DESCONOCIDO",
+      "bActivo": 1
+    },
+    {
+      "iIdEnfermero": 98,
+      "varNombres": "ANGELA",
+      "varApellidos": "VIVAS",
+      "bActivo": 1
+    },
+    {
+      "iIdEnfermero": 99,
+      "varNombres": "DIANA",
+      "varApellidos": "GARCIA",
+      "bActivo": 1
+    },
+    {
+      "iIdEnfermero": 91,
+      "varNombres": "DIANA",
+      "varApellidos": "MUNOZ",
+      "bActivo": 1
+    },
+    {
+      "iIdEnfermero": 79,
+      "varNombres": "ESTRELLA",
+      "varApellidos": "DIAZ",
+      "bActivo": 1
+    },
+    {
+      "iIdEnfermero": 92,
+      "varNombres": "GABRIELA",
+      "varApellidos": "SOTO",
+      "bActivo": 1
+    },
+    {
+      "iIdEnfermero": 101,
+      "varNombres": "IRVING ALEXIS",
+      "varApellidos": "ENRIQUEZ SALDARRIAGA",
+      "bActivo": 1
+    },
+    {
+      "iIdEnfermero": 94,
+      "varNombres": "JHOANA",
+      "varApellidos": "QUINTERO",
+      "bActivo": 1
+    },
+    {
+      "iIdEnfermero": 97,
+      "varNombres": "JONATHAN",
+      "varApellidos": "BALANTA",
+      "bActivo": 1
+    },
+    {
+      "iIdEnfermero": 81,
+      "varNombres": "KAROL",
+      "varApellidos": "ROMO",
+      "bActivo": 1
+    },
+    {
+      "iIdEnfermero": 95,
+      "varNombres": "Luz",
+      "varApellidos": "Karine",
+      "bActivo": 1
+    },
+    {
+      "iIdEnfermero": 2,
+      "varNombres": "LUZ MARINA",
+      "varApellidos": "CAÑAVERAL",
+      "bActivo": 1
+    },
+    {
+      "iIdEnfermero": 93,
+      "varNombres": "MAYRA",
+      "varApellidos": "CUBIDES",
+      "bActivo": 1
+    },
+    {
+      "iIdEnfermero": 64,
+      "varNombres": "MELLISA",
+      "varApellidos": "TENORIO",
+      "bActivo": 1
+    },
+    {
+      "iIdEnfermero": 89,
+      "varNombres": "Milena",
+      "varApellidos": "Adrada",
+      "bActivo": 1
+    },
+    {
+      "iIdEnfermero": 82,
+      "varNombres": "NASLY",
+      "varApellidos": "VELASCO",
+      "bActivo": 1
+    },
+    {
+      "iIdEnfermero": 76,
+      "varNombres": "NATALY",
+      "varApellidos": "CUETIA",
+      "bActivo": 1
+    },
+    {
+      "iIdEnfermero": 90,
+      "varNombres": "PAOLA ANDREA",
+      "varApellidos": "BENAVIDEZ TORRES",
+      "bActivo": 1
+    },
+    {
+      "iIdEnfermero": 85,
+      "varNombres": "SARY",
+      "varApellidos": "VARONA",
+      "bActivo": 1
+    },
+    {
+      "iIdEnfermero": 96,
+      "varNombres": "SUSAN",
+      "varApellidos": "VARENO",
+      "bActivo": 1
+    },
+    {
+      "iIdEnfermero": 100,
+      "varNombres": "TANIA  FERNANDA",
+      "varApellidos": "VALDES  MERA",
+      "bActivo": 1
+    },
+    {
+      "iIdEnfermero": 87,
+      "varNombres": "VALENTINA",
+      "varApellidos": "ZAMORANO",
+      "bActivo": 1
+    },
+    {
+      "iIdEnfermero": 31,
+      "varNombres": "XENIA",
+      "varApellidos": "PINZON LOPEZ",
+      "bActivo": 1
+    },
+    {
+      "iIdEnfermero": 84,
+      "varNombres": "YAMILE",
+      "varApellidos": "ARBOLEDA",
+      "bActivo": 1
+    },
+    {
+      "iIdEnfermero": 73,
+      "varNombres": "YARITZA",
+      "varApellidos": "TREJOS",
+      "bActivo": 1
+    },
+    {
+      "iIdEnfermero": 80,
+      "varNombres": "YESICA",
+      "varApellidos": "VALENTERRA",
+      "bActivo": 1
+    },
+    {
+      "iIdEnfermero": 27,
+      "varNombres": "ADMIN",
+      "varApellidos": "ADMIN",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 51,
+      "varNombres": "ALBA",
+      "varApellidos": "GARCÍA",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 29,
+      "varNombres": "ANA MARIA",
+      "varApellidos": "VALENCIA GALVEZ",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 49,
+      "varNombres": "ANDRES",
+      "varApellidos": "MARIN",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 30,
+      "varNombres": "ANDRES",
+      "varApellidos": "CUERVO",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 61,
+      "varNombres": "ANGIE",
+      "varApellidos": "CASTILLO",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 21,
+      "varNombres": "ANGIE ESTEPHANIA",
+      "varApellidos": "RAMOS TINTINAGO",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 1,
+      "varNombres": "AURA ROMERO",
+      "varApellidos": "RAMIREZ",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 22,
+      "varNombres": "BRIGITTE VANESSA",
+      "varApellidos": "GIRALDO BIUCHE",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 60,
+      "varNombres": "CLAUDIA",
+      "varApellidos": "FERNANDEZ",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 56,
+      "varNombres": "CLAUDIA",
+      "varApellidos": "ROJAS",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 23,
+      "varNombres": "DANIELA",
+      "varApellidos": "GIRALDO OSORIO",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 54,
+      "varNombres": "DANIELA",
+      "varApellidos": "VALENCIA",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 74,
+      "varNombres": "DIANA",
+      "varApellidos": "RODRIGUEZ",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 40,
+      "varNombres": "ESTEFANI",
+      "varApellidos": "MUÑOZ CÁRDENAS",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 86,
+      "varNombres": "ESTEFANIA",
+      "varApellidos": "TAFUR BEDOYA",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 4,
+      "varNombres": "FANIA",
+      "varApellidos": "ALVAREZ",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 50,
+      "varNombres": "HAROLD",
+      "varApellidos": "VALDES",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 32,
+      "varNombres": "ISABEL",
+      "varApellidos": "SALAZAR VIVAS",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 65,
+      "varNombres": "JENNIFER",
+      "varApellidos": "IPIA",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 14,
+      "varNombres": "JENNIFER",
+      "varApellidos": "NORIEGA ROCHA",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 78,
+      "varNombres": "JESSICA",
+      "varApellidos": "VALLEJO",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 10,
+      "varNombres": "JULIETH PATRICIA",
+      "varApellidos": "MOSQUERA VASQUEZ",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 36,
+      "varNombres": "JUSTINA",
+      "varApellidos": "COLORADO ZÚÑIGA",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 71,
+      "varNombres": "KAREN",
+      "varApellidos": "LOZANO",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 72,
+      "varNombres": "KAREN ALEJANDRA",
+      "varApellidos": "LOZANO",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 33,
+      "varNombres": "KAREN LORENA",
+      "varApellidos": "GARZÓN GUTIÉRREZ",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 15,
+      "varNombres": "KAROL PATRICIA",
+      "varApellidos": "BERMUDEZ GOMEZ",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 52,
+      "varNombres": "KATY",
+      "varApellidos": "MANCERA",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 66,
+      "varNombres": "KATY",
+      "varApellidos": "MANCERA",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 83,
+      "varNombres": "LADY",
+      "varApellidos": "MARQUEZ",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 47,
+      "varNombres": "LAURA",
+      "varApellidos": "AGUIRRE",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 44,
+      "varNombres": "LAURA",
+      "varApellidos": "SILVA",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 58,
+      "varNombres": "LEIDY",
+      "varApellidos": "ACOSTA",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 59,
+      "varNombres": "LEIDY",
+      "varApellidos": "GARCIA",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 48,
+      "varNombres": "LEIDY",
+      "varApellidos": "CHALARCA",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 77,
+      "varNombres": "LEONARDO",
+      "varApellidos": "GOMEZ",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 28,
+      "varNombres": "LILIAN VANESSA",
+      "varApellidos": "MUÑOZ RODRIGUEZ",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 38,
+      "varNombres": "LINA LICETH",
+      "varApellidos": "LARGO CÓRDOBA",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 19,
+      "varNombres": "LINA MARCELA",
+      "varApellidos": "LOPEZ CABALLERO",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 25,
+      "varNombres": "LINA MARCELA",
+      "varApellidos": "LOPEZ CABALLERO",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 18,
+      "varNombres": "LINA MARIA",
+      "varApellidos": "LOPEZ",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 69,
+      "varNombres": "LUISA",
+      "varApellidos": "VALENCIA",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 34,
+      "varNombres": "LUISA FERNANDA",
+      "varApellidos": "PABÓN GUTIÉRREZ",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 11,
+      "varNombres": "MARIA DEL PILAR",
+      "varApellidos": "PAZ JARAMILLO",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 13,
+      "varNombres": "MARIA DEL PILAR",
+      "varApellidos": "PAZ JARAMILLO",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 26,
+      "varNombres": "MARIA EUGENIA",
+      "varApellidos": "VALENCIA QUINTERO",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 42,
+      "varNombres": "MARLEN JANETH",
+      "varApellidos": "CHILITO SUAREZ",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 3,
+      "varNombres": "MARTHA CECILIA",
+      "varApellidos": "LEON",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 45,
+      "varNombres": "MAUREN",
+      "varApellidos": "LOPEZ",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 35,
+      "varNombres": "MELANIE",
+      "varApellidos": "LÓPEZ JARAMILLO",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 41,
+      "varNombres": "MÓNICA",
+      "varApellidos": "PINZÓN",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 39,
+      "varNombres": "NEIDA MILENA",
+      "varApellidos": "ADRADA",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 5,
+      "varNombres": "ORFA NELLY",
+      "varApellidos": "VIDAL CHARA",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 24,
+      "varNombres": "ROSA JULIETH",
+      "varApellidos": "ORTIZ RENDON",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 17,
+      "varNombres": "ROSA YULIETH",
+      "varApellidos": "ORTIZ",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 88,
+      "varNombres": "SINDY",
+      "varApellidos": "CASTELLAR",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 20,
+      "varNombres": "STIVEN ",
+      "varApellidos": "CHAUX TELECHE",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 16,
+      "varNombres": "TATIANA",
+      "varApellidos": "ARDILA DELGADO",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 57,
+      "varNombres": "TATIANA",
+      "varApellidos": "CASTILLO",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 55,
+      "varNombres": "VALENTINA",
+      "varApellidos": "MARROQUIN",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 46,
+      "varNombres": "VALERIA",
+      "varApellidos": "MOLINA",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 62,
+      "varNombres": "VALERIA",
+      "varApellidos": "CORTES",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 53,
+      "varNombres": "VILLANETH",
+      "varApellidos": "MOSQUERA",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 67,
+      "varNombres": "YASBLEIDY",
+      "varApellidos": "BEDOYA",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 68,
+      "varNombres": "YASBLEIDY",
+      "varApellidos": "BEDOYA",
+      "bActivo": 0
+    },
+    {
+      "iIdEnfermero": 43,
+      "varNombres": "YURANNI",
+      "varApellidos": "AGUALIMPIA",
+      "bActivo": 0
+    }
+  ],
+  "etapas_vacunacion": [
+    {
+      "id": 1,
+      "etapa": "Etapa 1",
+      "patologia_id": 40,
+      "created_at": "2021-07-31T16:50:33.000000Z",
+      "updated_at": "2021-07-31T16:50:33.000000Z"
+    },
+    {
+      "id": 2,
+      "etapa": "Etapa 2",
+      "patologia_id": 40,
+      "created_at": "2021-07-31T16:50:33.000000Z",
+      "updated_at": "2021-07-31T16:50:33.000000Z"
+    },
+    {
+      "id": 3,
+      "etapa": "Etapa 3",
+      "patologia_id": 40,
+      "created_at": "2021-07-31T16:50:33.000000Z",
+      "updated_at": "2021-07-31T16:50:33.000000Z"
+    },
+    {
+      "id": 4,
+      "etapa": "Etapa 4",
+      "patologia_id": 40,
+      "created_at": "2021-07-31T16:50:33.000000Z",
+      "updated_at": "2021-07-31T16:50:33.000000Z"
+    },
+    {
+      "id": 5,
+      "etapa": "Etapa 5",
+      "patologia_id": 40,
+      "created_at": "2021-07-31T16:50:33.000000Z",
+      "updated_at": "2021-07-31T16:50:33.000000Z"
+    },
+    {
+      "id": 6,
+      "etapa": "RD v-14 / v15",
+      "patologia_id": 40,
+      "created_at": "2021-10-30T11:50:33.000000Z",
+      "updated_at": "2021-10-30T11:50:33.000000Z"
+    }
+  ],
+  "novedades_aplicacion": [
+    {
+      "id": 2,
+      "novedad": "APLICACIÓN FUERA DE LA EDAD",
+      "created_at": "2021-07-31T16:50:33.000000Z",
+      "updated_at": "2021-07-31T16:50:33.000000Z"
+    },
+    {
+      "id": 3,
+      "novedad": "CONTAMINACION DEL BIOLÓGICO/DISPOSITIVO MÉDICO",
+      "created_at": "2021-07-31T16:50:33.000000Z",
+      "updated_at": "2021-07-31T16:50:33.000000Z"
+    },
+    {
+      "id": 5,
+      "novedad": "ERRORES EN LA MANIPULACION",
+      "created_at": "2021-07-31T16:50:33.000000Z",
+      "updated_at": "2021-07-31T16:50:33.000000Z"
+    },
+    {
+      "id": 7,
+      "novedad": "FARMACOVIGILANCIA/ TECNOVIGILANCIA",
+      "created_at": "2021-07-31T16:50:33.000000Z",
+      "updated_at": "2021-07-31T16:50:33.000000Z"
+    },
+    {
+      "id": 4,
+      "novedad": "FRASCO/VIAL  ROTO",
+      "created_at": "2021-07-31T16:50:33.000000Z",
+      "updated_at": "2021-07-31T16:50:33.000000Z"
+    },
+    {
+      "id": 1,
+      "novedad": "INTERRUPCION DE CADENA DE FRIO",
+      "created_at": "2021-07-31T16:50:33.000000Z",
+      "updated_at": "2021-07-31T16:50:33.000000Z"
+    },
+    {
+      "id": 12,
+      "novedad": "NINGUNO",
+      "created_at": "2021-07-31T16:50:33.000000Z",
+      "updated_at": "2021-07-31T16:50:33.000000Z"
+    },
+    {
+      "id": 11,
+      "novedad": "POR FRASCO ABIERTO  ",
+      "created_at": "2021-07-31T16:50:33.000000Z",
+      "updated_at": "2021-07-31T16:50:33.000000Z"
+    },
+    {
+      "id": 10,
+      "novedad": "RECONSTITUCION BIOLÓGICO",
+      "created_at": "2021-07-31T16:50:33.000000Z",
+      "updated_at": "2021-07-31T16:50:33.000000Z"
+    },
+    {
+      "id": 9,
+      "novedad": "SINIESTRO O ROBO",
+      "created_at": "2021-07-31T16:50:33.000000Z",
+      "updated_at": "2021-07-31T16:50:33.000000Z"
+    },
+    {
+      "id": 6,
+      "novedad": "VENCIMIENTO DEL BIOLÓGICO/DISPOSITIVO MÉDICO",
+      "created_at": "2021-07-31T16:50:33.000000Z",
+      "updated_at": "2021-07-31T16:50:33.000000Z"
+    },
+    {
+      "id": 8,
+      "novedad": "VOMITO FRANCO",
+      "created_at": "2021-07-31T16:50:33.000000Z",
+      "updated_at": "2021-07-31T16:50:33.000000Z"
+    }
+  ]
+}

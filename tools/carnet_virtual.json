@@ -1,0 +1,105 @@
+// CONSULTA USUARIO
+https://carnet.ipspfarallones.com.co/api/clientes?docName=DOCUMENTO&mayor_de=&menor_de=
+https://carnet.ipspfarallones.com.co/api/clientes?docName=26050010145814&mayor_de=&menor_de=
+// SI EXISTE
+{
+    "clients": [
+        {
+            "iIdCliente": 135195,
+            "varNombres": "HIJA DE LICETH TATIANA",
+            "varApellidos": "ZAPATA ERAZO",
+            "varNUIP": "26050010145814",
+            "varTelefono1": null,
+            "varTelefono2": null,
+            "varCelular": "3173858491",
+            "varDireccionDomicilio": "CARRERA 12 54 17",
+            "dtFechaNacimiento": "2026-04-30 00:00:00",
+            "bEstado": 1,
+            "varCorreo1": "YESSLERCABRERA46@GMAIL.COM",
+            "varCorreo2": null
+        }
+    ]
+}
+// NO EXISTE
+{
+    "clients": []
+}
+
+
+// ENDEPOINT REGISTRO USUARIOS - REVISAR SI ES CORRESTO, ENVIA POR PYLOAD
+https://carnet.ipspfarallones.com.co/clientes
+
+
+DOCUMENTO DE LA MADRE NO SE REGISTRA A MENOS QUE LA MADRE ESTE CCREADA COMO USUARIA EN EL SISTEMA, SI LA MADRE NO ESTA CREADA COMO USUARIA EN EL SISTEMA SE DEBE DEJAR EL CAMPO DOCUMENTO DE LA MADRE VACIO, SI LA MADRE ESTA CREADA COMO USUARIA EN EL SISTEMA SE DEBE REGISTRAR EL NUMERO DE DOCUMENTO DE LA MADRE EN EL CAMPO DOCUMENTO DE LA MADRE
+
+// ENVIADO POR PYLOAD
+{
+    "nombres": "HIJA DE LICETH",
+    "segundo_nombre": "TATIANA",
+    "primer_apellido": "ZAPATA",
+    "segundo_apellido": "ERAZO",
+    "sexo": "MUJER",
+    "genero": "F",
+    "orientacionSexual": "",
+    "fecha_nacimiento": "2026-04-30",
+    "pais_nac": "COLOMBIA",
+    "estatus_migratorio": "N/A",
+    "lugar_nacimiento": "",
+    "peso_nacer": "",
+    "talla_nacer": "",
+    "pais_residencia": "COLOMBIA",
+    "municipio_id": 1071,
+    "comuna_localidad": "",
+    "area_residencia": "URBANA",
+    "barrio": "VILLA COLOMBIA",
+    "direccion": "CARRERA 12 54 17",
+    "tipo_documento_id": 13,
+    "numero_documento": "26050010145814",
+    "entidad_id": 19,
+    "tipo_regimen_id": 1,
+    "tipo_etnia_id": 6,
+    "desplazado": false,
+    "discapacitado": false,
+    "fallecido": false,
+    "conflit_armado": false,
+    "poblacion_migrante": false,
+    "condicion_usuaria": "",
+    "gestante": false,
+    "fecha_ultima_menstruacion": "",
+    "institucion_parto": "",
+    "edad_gestacional": "",
+    "fecha_prob_parto": "",
+    "cantidad_embarazos_prev": "",
+    "fecha_regis_antecedente": "",
+    "tipo_regis_antecedente": "",
+    "descrip_regis_antecedente": "",
+    "observ_regis_antecedente": "",
+    "sema_gestac": "",
+    "estudia_act": "",
+    "trabjador_salud": "",
+    "ts_area": "",
+    "poblacion_diag_riesgo": "",
+    "pdr_diagnostico": "",
+    "documento_padre": "",
+    "documento_madre": "",
+    "documento_acudiente": "",
+    "telefono_1": "",
+    "telefono_2": "",
+    "aut_llamadas": true,
+    "aut_correos": true,
+    "evento_contraindique": false,
+    "tipo_evento_contraindique": "",
+    "reaccion_bio": false,
+    "tipo_reaccion_bio": "",
+    "indicativo_tel": "",
+    "celular": 3173858491,
+    "correo_1": "YESSLERCABRERA46@GMAIL.COM",
+    "correo_2": "",
+    "observaciones": "",
+    "estado": "",
+    "errors": {
+        "direccion": [
+            "El formato de direccion es inválido."
+        ]
+    }
+}

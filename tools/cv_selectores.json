@@ -1,0 +1,1955 @@
+{
+    "paises": [
+        {
+            "id": 1,
+            "codigo_pais": "013",
+            "pais": "AFGANISTAN",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 2,
+            "codigo_pais": "017",
+            "pais": "ALBANIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 3,
+            "codigo_pais": "023",
+            "pais": "ALEMANIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 8,
+            "codigo_pais": "037",
+            "pais": "ANDORRA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 9,
+            "codigo_pais": "040",
+            "pais": "ANGOLA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 10,
+            "codigo_pais": "041",
+            "pais": "ANGUILLA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 11,
+            "codigo_pais": "043",
+            "pais": "ANTIGUA Y BARBUDA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 12,
+            "codigo_pais": "047",
+            "pais": "ANTILLAS HOLANDESAS",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 13,
+            "codigo_pais": "053",
+            "pais": "ARABIA SAUDITA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 14,
+            "codigo_pais": "059",
+            "pais": "ARGELIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 15,
+            "codigo_pais": "063",
+            "pais": "ARGENTINA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 4,
+            "codigo_pais": "026",
+            "pais": "ARMENIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 5,
+            "codigo_pais": "027",
+            "pais": "ARUBA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 16,
+            "codigo_pais": "069",
+            "pais": "AUSTRALIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 17,
+            "codigo_pais": "072",
+            "pais": "AUSTRIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 18,
+            "codigo_pais": "074",
+            "pais": "AZERBAIJAN",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 19,
+            "codigo_pais": "077",
+            "pais": "BAHAMAS",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 20,
+            "codigo_pais": "080",
+            "pais": "BAHREIN",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 21,
+            "codigo_pais": "081",
+            "pais": "BANGLADESH",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 22,
+            "codigo_pais": "083",
+            "pais": "BARBADOS",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 26,
+            "codigo_pais": "091",
+            "pais": "BELARUS",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 23,
+            "codigo_pais": "087",
+            "pais": "BELGICA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 24,
+            "codigo_pais": "088",
+            "pais": "BELICE",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 57,
+            "codigo_pais": "229",
+            "pais": "BENIN",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 25,
+            "codigo_pais": "090",
+            "pais": "BERMUDAS",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 27,
+            "codigo_pais": "093",
+            "pais": "BIRMANIA (MYANMAR)",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 28,
+            "codigo_pais": "097",
+            "pais": "BOLIVIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 6,
+            "codigo_pais": "029",
+            "pais": "BOSNIA-HERZEGOVINA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 29,
+            "codigo_pais": "101",
+            "pais": "BOTSWANA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 30,
+            "codigo_pais": "105",
+            "pais": "BRASIL",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 31,
+            "codigo_pais": "108",
+            "pais": "BRUNEI DARUSSALAM",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 32,
+            "codigo_pais": "111",
+            "pais": "BULGARIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 7,
+            "codigo_pais": "031",
+            "pais": "BURKINA FASSO",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 33,
+            "codigo_pais": "115",
+            "pais": "BURUNDI",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 34,
+            "codigo_pais": "119",
+            "pais": "BUTAN",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 35,
+            "codigo_pais": "127",
+            "pais": "CABO VERDE",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 36,
+            "codigo_pais": "137",
+            "pais": "CAIMAN, ISLAS",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 37,
+            "codigo_pais": "141",
+            "pais": "CAMBOYA (KAMPUCHEA)",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 38,
+            "codigo_pais": "145",
+            "pais": "CAMERUN, REPUBLICA UNIDA DEL",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 39,
+            "codigo_pais": "149",
+            "pais": "CANADA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 52,
+            "codigo_pais": "203",
+            "pais": "CHAD",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 53,
+            "codigo_pais": "211",
+            "pais": "CHILE",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 54,
+            "codigo_pais": "215",
+            "pais": "CHINA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 56,
+            "codigo_pais": "221",
+            "pais": "CHIPRE",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 41,
+            "codigo_pais": "165",
+            "pais": "COCOS (KEELING), ISLAS",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 42,
+            "codigo_pais": "169",
+            "pais": "COLOMBIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 43,
+            "codigo_pais": "173",
+            "pais": "COMORAS",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 44,
+            "codigo_pais": "177",
+            "pais": "CONGO",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 45,
+            "codigo_pais": "183",
+            "pais": "COOK, ISLAS",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 46,
+            "codigo_pais": "187",
+            "pais": "COREA (NORTE), REPUBLICA POPULAR DEMOCRATICA DE",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 47,
+            "codigo_pais": "190",
+            "pais": "COREA (SUR), REPUBLICA DE",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 48,
+            "codigo_pais": "193",
+            "pais": "COSTA DE MARFIL",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 49,
+            "codigo_pais": "196",
+            "pais": "COSTA RICA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 50,
+            "codigo_pais": "198",
+            "pais": "CROACIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 51,
+            "codigo_pais": "199",
+            "pais": "CUBA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 58,
+            "codigo_pais": "232",
+            "pais": "DINAMARCA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 205,
+            "codigo_pais": "783",
+            "pais": "DJIBOUTI",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 59,
+            "codigo_pais": "235",
+            "pais": "DOMINICA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 60,
+            "codigo_pais": "239",
+            "pais": "ECUADOR",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 61,
+            "codigo_pais": "240",
+            "pais": "EGIPTO",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 62,
+            "codigo_pais": "242",
+            "pais": "EL SALVADOR",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 64,
+            "codigo_pais": "244",
+            "pais": "EMIRATOS ARABES UNIDOS",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 63,
+            "codigo_pais": "243",
+            "pais": "ERITREA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 66,
+            "codigo_pais": "246",
+            "pais": "ESLOVAQUIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 67,
+            "codigo_pais": "247",
+            "pais": "ESLOVENIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 65,
+            "codigo_pais": "245",
+            "pais": "ESPA\u00d1A",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 68,
+            "codigo_pais": "249",
+            "pais": "ESTADOS UNIDOS",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 69,
+            "codigo_pais": "251",
+            "pais": "ESTONIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 70,
+            "codigo_pais": "253",
+            "pais": "ETIOPIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 71,
+            "codigo_pais": "259",
+            "pais": "FEROE, ISLAS",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 225,
+            "codigo_pais": "870",
+            "pais": "FIJI",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 72,
+            "codigo_pais": "267",
+            "pais": "FILIPINAS",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 73,
+            "codigo_pais": "271",
+            "pais": "FINLANDIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 74,
+            "codigo_pais": "275",
+            "pais": "FRANCIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 75,
+            "codigo_pais": "281",
+            "pais": "GABON",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 76,
+            "codigo_pais": "285",
+            "pais": "GAMBIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 77,
+            "codigo_pais": "287",
+            "pais": "GEORGIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 78,
+            "codigo_pais": "289",
+            "pais": "GHANA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 79,
+            "codigo_pais": "293",
+            "pais": "GIBRALTAR",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 80,
+            "codigo_pais": "297",
+            "pais": "GRANADA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 81,
+            "codigo_pais": "301",
+            "pais": "GRECIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 82,
+            "codigo_pais": "305",
+            "pais": "GROENLANDIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 83,
+            "codigo_pais": "309",
+            "pais": "GUADALUPE",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 84,
+            "codigo_pais": "313",
+            "pais": "GUAM",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 85,
+            "codigo_pais": "317",
+            "pais": "GUATEMALA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 90,
+            "codigo_pais": "337",
+            "pais": "GUAYANA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 86,
+            "codigo_pais": "325",
+            "pais": "GUAYANA FRANCESA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 87,
+            "codigo_pais": "329",
+            "pais": "GUINEA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 88,
+            "codigo_pais": "331",
+            "pais": "GUINEA ECUATORIAL",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 89,
+            "codigo_pais": "334",
+            "pais": "GUINEA-BISSAU",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 91,
+            "codigo_pais": "341",
+            "pais": "HAITI",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 92,
+            "codigo_pais": "345",
+            "pais": "HONDURAS",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 93,
+            "codigo_pais": "351",
+            "pais": "HONG KONG",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 94,
+            "codigo_pais": "355",
+            "pais": "HUNGRIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 95,
+            "codigo_pais": "361",
+            "pais": "INDIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 96,
+            "codigo_pais": "365",
+            "pais": "INDONESIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 97,
+            "codigo_pais": "369",
+            "pais": "IRAK",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 98,
+            "codigo_pais": "372",
+            "pais": "IRAN, REPUBLICA ISLAMICA DEL",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 99,
+            "codigo_pais": "375",
+            "pais": "IRLANDA (EIRE)",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 100,
+            "codigo_pais": "379",
+            "pais": "ISLANDIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 101,
+            "codigo_pais": "383",
+            "pais": "ISRAEL",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 102,
+            "codigo_pais": "386",
+            "pais": "ITALIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 103,
+            "codigo_pais": "391",
+            "pais": "JAMAICA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 104,
+            "codigo_pais": "399",
+            "pais": "JAPON",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 105,
+            "codigo_pais": "403",
+            "pais": "JORDANIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 106,
+            "codigo_pais": "406",
+            "pais": "KASAJSTAN",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 107,
+            "codigo_pais": "410",
+            "pais": "KENIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 109,
+            "codigo_pais": "412",
+            "pais": "KIRGUIZISTAN",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 108,
+            "codigo_pais": "411",
+            "pais": "KIRIBATI",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 110,
+            "codigo_pais": "413",
+            "pais": "KUWAIT",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 111,
+            "codigo_pais": "420",
+            "pais": "LAOS, REPUBLICA POPULAR DEMOCRATICA DE",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 112,
+            "codigo_pais": "426",
+            "pais": "LESOTHO",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 113,
+            "codigo_pais": "429",
+            "pais": "LETONIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 114,
+            "codigo_pais": "431",
+            "pais": "LIBANO",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 115,
+            "codigo_pais": "434",
+            "pais": "LIBERIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 116,
+            "codigo_pais": "438",
+            "pais": "LIBIA (INCLUYE FEZZAN)",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 117,
+            "codigo_pais": "440",
+            "pais": "LIECHTENSTEIN",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 118,
+            "codigo_pais": "443",
+            "pais": "LITUANIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 119,
+            "codigo_pais": "445",
+            "pais": "LUXEMBURGO",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 120,
+            "codigo_pais": "447",
+            "pais": "MACAO",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 121,
+            "codigo_pais": "448",
+            "pais": "MACEDONIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 122,
+            "codigo_pais": "450",
+            "pais": "MADAGASCAR",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 124,
+            "codigo_pais": "458",
+            "pais": "MALAWI",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 123,
+            "codigo_pais": "455",
+            "pais": "MALAYSIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 125,
+            "codigo_pais": "461",
+            "pais": "MALDIVAS",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 126,
+            "codigo_pais": "464",
+            "pais": "MALI",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 127,
+            "codigo_pais": "467",
+            "pais": "MALTA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 128,
+            "codigo_pais": "469",
+            "pais": "MARIANAS DEL NORTE, ISLAS",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 130,
+            "codigo_pais": "474",
+            "pais": "MARRUECOS",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 129,
+            "codigo_pais": "472",
+            "pais": "MARSHALL, ISLAS",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 131,
+            "codigo_pais": "477",
+            "pais": "MARTINICA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 132,
+            "codigo_pais": "485",
+            "pais": "MAURICIO",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 133,
+            "codigo_pais": "488",
+            "pais": "MAURITANIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 134,
+            "codigo_pais": "493",
+            "pais": "MEXICO",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 135,
+            "codigo_pais": "494",
+            "pais": "MICRONESIA, ESTADOS FEDERADOS DE",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 136,
+            "codigo_pais": "496",
+            "pais": "MOLDAVIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 138,
+            "codigo_pais": "498",
+            "pais": "MONACO",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 137,
+            "codigo_pais": "497",
+            "pais": "MONGOLIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 139,
+            "codigo_pais": "501",
+            "pais": "MONSERRAT, ISLA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 140,
+            "codigo_pais": "505",
+            "pais": "MOZAMBIQUE",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 141,
+            "codigo_pais": "507",
+            "pais": "NAMIBIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 142,
+            "codigo_pais": "508",
+            "pais": "NAURU",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 143,
+            "codigo_pais": "511",
+            "pais": "NAVIDAD (CHRISTMAS), ISLAS",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 144,
+            "codigo_pais": "517",
+            "pais": "NEPAL",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 145,
+            "codigo_pais": "521",
+            "pais": "NICARAGUA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 146,
+            "codigo_pais": "525",
+            "pais": "NIGER",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 147,
+            "codigo_pais": "528",
+            "pais": "NIGERIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 148,
+            "codigo_pais": "531",
+            "pais": "NIUE, ISLA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 149,
+            "codigo_pais": "535",
+            "pais": "NORFOLK, ISLA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 150,
+            "codigo_pais": "538",
+            "pais": "NORUEGA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 151,
+            "codigo_pais": "542",
+            "pais": "NUEVA CALEDONIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 153,
+            "codigo_pais": "548",
+            "pais": "NUEVA ZELANDIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 155,
+            "codigo_pais": "556",
+            "pais": "OMAN",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 156,
+            "codigo_pais": "566",
+            "pais": "PACIFICO, ISLAS (USA)",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 157,
+            "codigo_pais": "573",
+            "pais": "PAISES BAJOS (HOLANDA)",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 158,
+            "codigo_pais": "576",
+            "pais": "PAKISTAN",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 159,
+            "codigo_pais": "578",
+            "pais": "PALAU, ISLAS",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 160,
+            "codigo_pais": "580",
+            "pais": "PANAMA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 152,
+            "codigo_pais": "545",
+            "pais": "PAPUASIA NUEVA GUINEA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 161,
+            "codigo_pais": "586",
+            "pais": "PARAGUAY",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 162,
+            "codigo_pais": "589",
+            "pais": "PERU",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 163,
+            "codigo_pais": "593",
+            "pais": "PITCAIRN, ISLA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 164,
+            "codigo_pais": "599",
+            "pais": "POLINESIA FRANCESA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 165,
+            "codigo_pais": "603",
+            "pais": "POLONIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 166,
+            "codigo_pais": "607",
+            "pais": "PORTUGAL",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 167,
+            "codigo_pais": "611",
+            "pais": "PUERTO RICO",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 168,
+            "codigo_pais": "618",
+            "pais": "QATAR",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 169,
+            "codigo_pais": "628",
+            "pais": "REINO UNIDO",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 170,
+            "codigo_pais": "640",
+            "pais": "REPUBLICA CENTROAFRICANA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 171,
+            "codigo_pais": "644",
+            "pais": "REPUBLICA CHECA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 172,
+            "codigo_pais": "647",
+            "pais": "REPUBLICA DOMINICANA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 173,
+            "codigo_pais": "660",
+            "pais": "REUNION",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 176,
+            "codigo_pais": "675",
+            "pais": "RUANDA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 175,
+            "codigo_pais": "670",
+            "pais": "RUMANIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 177,
+            "codigo_pais": "676",
+            "pais": "RUSIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 179,
+            "codigo_pais": "685",
+            "pais": "SAHARA OCCIDENTAL",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 178,
+            "codigo_pais": "677",
+            "pais": "SALOMON, ISLAS",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 180,
+            "codigo_pais": "687",
+            "pais": "SAMOA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 181,
+            "codigo_pais": "690",
+            "pais": "SAMOA NORTEAMERICANA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 182,
+            "codigo_pais": "695",
+            "pais": "SAN CRISTOBAL Y NIEVES",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 183,
+            "codigo_pais": "697",
+            "pais": "SAN MARINO",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 184,
+            "codigo_pais": "700",
+            "pais": "SAN PEDRO Y MIGUELON",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 185,
+            "codigo_pais": "705",
+            "pais": "SAN VICENTE Y LAS GRANADINAS",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 186,
+            "codigo_pais": "710",
+            "pais": "SANTA ELENA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 187,
+            "codigo_pais": "715",
+            "pais": "SANTA LUCIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 40,
+            "codigo_pais": "159",
+            "pais": "SANTA SEDE",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 188,
+            "codigo_pais": "720",
+            "pais": "SANTO TOME Y PRINCIPE",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 189,
+            "codigo_pais": "728",
+            "pais": "SENEGAL",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 190,
+            "codigo_pais": "731",
+            "pais": "SEYCHELLES",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 191,
+            "codigo_pais": "735",
+            "pais": "SIERRA LEONA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 192,
+            "codigo_pais": "741",
+            "pais": "SINGAPUR",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 193,
+            "codigo_pais": "744",
+            "pais": "SIRIA, REPUBLICA ARABE DE",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 194,
+            "codigo_pais": "748",
+            "pais": "SOMALIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 195,
+            "codigo_pais": "750",
+            "pais": "SRI LANKA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 196,
+            "codigo_pais": "756",
+            "pais": "SUDAFRICA, REPUBLICA DE",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 197,
+            "codigo_pais": "759",
+            "pais": "SUDAN",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 198,
+            "codigo_pais": "764",
+            "pais": "SUECIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 199,
+            "codigo_pais": "767",
+            "pais": "SUIZA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 200,
+            "codigo_pais": "770",
+            "pais": "SURINAM",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 201,
+            "codigo_pais": "773",
+            "pais": "SWAZILANDIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 202,
+            "codigo_pais": "774",
+            "pais": "TADJIKISTAN",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 203,
+            "codigo_pais": "776",
+            "pais": "TAILANDIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 55,
+            "codigo_pais": "218",
+            "pais": "TAIWAN (FORMOSA)",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 204,
+            "codigo_pais": "780",
+            "pais": "TANZANIA, REPUBLICA UNIDA DE",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 206,
+            "codigo_pais": "787",
+            "pais": "TERRITORIO BRITANICO DEL OCEANO INDICO",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 207,
+            "codigo_pais": "788",
+            "pais": "TIMOR DEL ESTE",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 208,
+            "codigo_pais": "800",
+            "pais": "TOGO",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 209,
+            "codigo_pais": "805",
+            "pais": "TOKELAU",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 210,
+            "codigo_pais": "810",
+            "pais": "TONGA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 211,
+            "codigo_pais": "815",
+            "pais": "TRINIDAD Y TOBAGO",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 212,
+            "codigo_pais": "820",
+            "pais": "TUNICIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 213,
+            "codigo_pais": "823",
+            "pais": "TURCAS Y CAICOS, ISLAS",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 214,
+            "codigo_pais": "825",
+            "pais": "TURKMENISTAN",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 215,
+            "codigo_pais": "827",
+            "pais": "TURQUIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 216,
+            "codigo_pais": "828",
+            "pais": "TUVALU",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 217,
+            "codigo_pais": "830",
+            "pais": "UCRANIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 218,
+            "codigo_pais": "833",
+            "pais": "UGANDA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 219,
+            "codigo_pais": "845",
+            "pais": "URUGUAY",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 220,
+            "codigo_pais": "847",
+            "pais": "UZBEKISTAN",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 154,
+            "codigo_pais": "551",
+            "pais": "VANUATU",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 221,
+            "codigo_pais": "850",
+            "pais": "VENEZUELA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 222,
+            "codigo_pais": "855",
+            "pais": "VIET NAM",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 223,
+            "codigo_pais": "863",
+            "pais": "VIRGENES, ISLAS (BRITANICAS)",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 224,
+            "codigo_pais": "866",
+            "pais": "VIRGENES, ISLAS (NORTEAMERICANAS)",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 226,
+            "codigo_pais": "875",
+            "pais": "WALLIS Y FORTUNA, ISLAS",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 227,
+            "codigo_pais": "880",
+            "pais": "YEMEN",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 228,
+            "codigo_pais": "885",
+            "pais": "YUGOSLAVIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 229,
+            "codigo_pais": "888",
+            "pais": "ZAIRE",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 230,
+            "codigo_pais": "890",
+            "pais": "ZAMBIA",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 174,
+            "codigo_pais": "665",
+            "pais": "ZIMBABWE",
+            "created_at": null,
+            "updated_at": null
+        },
+        {
+            "id": 231,
+            "codigo_pais": "897",
+            "pais": "ZONA NEUTRAL PALESTINA",
+            "created_at": null,
+            "updated_at": null
+        }
+    ]
+}
+
+
+{
+    "regionales": [
+        {
+            "id": 1,
+            "regional": "AMAZONIA",
+            "created_at": "2030-04-21T08:00:00.000000Z",
+            "updated_at": null
+        },
+        {
+            "id": 2,
+            "regional": "CARIBE",
+            "created_at": "2030-04-21T08:00:00.000000Z",
+            "updated_at": null
+        },
+        {
+            "id": 3,
+            "regional": "CENTRO ORIENTE",
+            "created_at": "2030-04-21T08:00:00.000000Z",
+            "updated_at": null
+        },
+        {
+            "id": 4,
+            "regional": "EJE CAFETERO",
+            "created_at": "2030-04-21T08:00:00.000000Z",
+            "updated_at": null
+        },
+        {
+            "id": 5,
+            "regional": "NOROCCIDENTE",
+            "created_at": "2030-04-21T08:00:00.000000Z",
+            "updated_at": null
+        },
+        {
+            "id": 6,
+            "regional": "NORORIENTE",
+            "created_at": "2030-04-21T08:00:00.000000Z",
+            "updated_at": null
+        },
+        {
+            "id": 7,
+            "regional": "SUROCCIDENTE",
+            "created_at": "2030-04-21T08:00:00.000000Z",
+            "updated_at": null
+        }
+    ]
+}
+
+
+{
+    "tipos_documento": [
+        {
+            "id": 1,
+            "codigo": "RC - Registro civil",
+            "nombre": "Registro civil"
+        },
+        {
+            "id": 2,
+            "codigo": "TI - Tarjeta de identidad",
+            "nombre": "Tarjeta de identidad"
+        },
+        {
+            "id": 3,
+            "codigo": "CC - C\u00e9dula de ciudadan\u00eda",
+            "nombre": "C\u00e9dula de ciudadan\u00eda"
+        },
+        {
+            "id": 4,
+            "codigo": "CE - C\u00e9dula de extranjer\u00eda",
+            "nombre": "C\u00e9dula de extranjer\u00eda"
+        },
+        {
+            "id": 5,
+            "codigo": "PA - Pasaporte",
+            "nombre": "Pasaporte"
+        },
+        {
+            "id": 6,
+            "codigo": "AS - Adulto sin identificaci\u00f3n",
+            "nombre": "Adulto sin identificaci\u00f3n"
+        },
+        {
+            "id": 7,
+            "codigo": "PE - Permiso especial de permanencia",
+            "nombre": "Permiso especial de permanencia"
+        },
+        {
+            "id": 8,
+            "codigo": "CD - Carnet diplomatico",
+            "nombre": "Carnet diplomatico"
+        },
+        {
+            "id": 9,
+            "codigo": "DE - Documento extranjero",
+            "nombre": "Documento extranjero"
+        },
+        {
+            "id": 10,
+            "codigo": "SC - Salvoconducto",
+            "nombre": "Salvoconducto"
+        },
+        {
+            "id": 11,
+            "codigo": "PPT - Permiso por proteccion temporal",
+            "nombre": "Permiso por proteccion temporal"
+        },
+        {
+            "id": 12,
+            "codigo": "MS - Menor sin identificacion",
+            "nombre": "Menor sin identificacion"
+        },
+        {
+            "id": 13,
+            "codigo": "CN - Certificado de nacido vivo",
+            "nombre": "Certificado de nacido vivo"
+        }
+    ]
+}
+
+
+{
+    "tipos_regimen": [
+        {
+            "id": 1,
+            "nombre": "CONTRIBUTIVO",
+            "descripcion": "descripcion",
+            "codigo": "CNT",
+            "estado": 1,
+            "created_at": "2021-07-31T16:50:33.000000Z",
+            "updated_at": "2021-07-31T16:50:33.000000Z"
+        },
+        {
+            "id": 2,
+            "nombre": "SUBSIDIADO",
+            "descripcion": "descripcion",
+            "codigo": "SBS",
+            "estado": 1,
+            "created_at": "2021-07-31T16:50:33.000000Z",
+            "updated_at": "2021-07-31T16:50:33.000000Z"
+        },
+        {
+            "id": 3,
+            "nombre": "EXEPCION Y ESPECIAL E INPEC",
+            "descripcion": "descripcion",
+            "codigo": null,
+            "estado": 1,
+            "created_at": "2021-07-31T16:50:33.000000Z",
+            "updated_at": "2021-07-31T16:50:33.000000Z"
+        },
+        {
+            "id": 4,
+            "nombre": "PLANES COMPLEMENTARIOS",
+            "descripcion": "descripcion",
+            "codigo": null,
+            "estado": 1,
+            "created_at": "2021-07-31T16:50:33.000000Z",
+            "updated_at": "2021-07-31T16:50:33.000000Z"
+        },
+        {
+            "id": 5,
+            "nombre": "POBLACION POBRE NO ASEGURADA",
+            "descripcion": "descripcion",
+            "codigo": null,
+            "estado": 1,
+            "created_at": "2021-07-31T16:50:33.000000Z",
+            "updated_at": "2021-07-31T16:50:33.000000Z"
+        }
+    ]
+}
+
+
+{
+    "tipos_etnia": [
+        {
+            "id": 1,
+            "nombre": "INDIGENA",
+            "descripcion": "descripcion",
+            "estado": 1,
+            "created_at": "2021-07-31T16:50:33.000000Z",
+            "updated_at": "2021-07-31T16:50:33.000000Z"
+        },
+        {
+            "id": 2,
+            "nombre": "ROM (GITANO)",
+            "descripcion": "descripcion",
+            "estado": 1,
+            "created_at": "2021-07-31T16:50:33.000000Z",
+            "updated_at": "2021-07-31T16:50:33.000000Z"
+        },
+        {
+            "id": 3,
+            "nombre": "RAIZAL",
+            "descripcion": "descripcion",
+            "estado": 1,
+            "created_at": "2021-07-31T16:50:33.000000Z",
+            "updated_at": "2021-07-31T16:50:33.000000Z"
+        },
+        {
+            "id": 4,
+            "nombre": "PALENQUERO",
+            "descripcion": "descripcion",
+            "estado": 1,
+            "created_at": "2021-07-31T16:50:33.000000Z",
+            "updated_at": "2021-07-31T16:50:33.000000Z"
+        },
+        {
+            "id": 5,
+            "nombre": "NEGRO(A) O AFROCOLOMBIANO(A)",
+            "descripcion": "descripcion",
+            "estado": 1,
+            "created_at": "2021-07-31T16:50:33.000000Z",
+            "updated_at": "2021-07-31T16:50:33.000000Z"
+        },
+        {
+            "id": 6,
+            "nombre": "NINGUNO DE LOS ANTERIORES",
+            "descripcion": "descripcion",
+            "estado": 1,
+            "created_at": "2021-07-31T16:50:33.000000Z",
+            "updated_at": "2021-07-31T16:50:33.000000Z"
+        }
+    ]
+}
+
+
+{
+    "iIdCliente": 135195,
+    "cEstado": "A",
+    "varDosis": 0,
+    "dtFechaAplicacion": "2026-05-01",
+    "varLote": "0324L013C",
+    "dtFechaVencimiento": "2027-05-01",
+    "idJornada": 20,
+    "desc_jornada": "",
+    "iIdSede": 1,
+    "iIdEntidad": 21,
+    "iIdMedico": 312,
+    "iIdEnfermero": 102,
+    "varEntidad": "CLINICA DE OCCIDENTE",
+    "varMedico": "* MEDICO EPS *",
+    "varEnfermero": "STEFANIA GONZALEZ BEDOYA",
+    "varEdadDias": 15,
+    "varEdadMeses": 0,
+    "varEdadAnos": 0,
+    "bAnulado": 0,
+    "vacunaSelect": {
+        "iIdVacunaxLaboratorio": 74,
+        "varNombre": "HEPATITIS B PAI",
+        "varLinea": "0",
+        "varGrupo": "0",
+        "varCodigo": "0",
+        "varCum": "0",
+        "varCubs": "0",
+        "varInvima": "0",
+        "varObservaciones": null,
+        "bActivo": 1,
+        "iIdVacuna": 1,
+        "iIdLaboratorio": 8,
+        "iIdVacunaxLaboratorioxClasificacion": 2,
+        "codigo_ips": "90001",
+        "average_price": 5000,
+        "pivot": {
+            "iIdPatologia": 7,
+            "iIdVacunaxLaboratorio": 74
+        },
+        "esquemas": [
+            {
+                "iIdEsquema": 2,
+                "iTiempo": 0,
+                "varNombre": "MESES",
+                "bActivo": 1,
+                "bVisible": 1,
+                "bCriterioMedico": 0,
+                "pivot": {
+                    "iIdVacunaxLaboratorio": 74,
+                    "iIdEsquema": 2,
+                    "iDosis": 0
+                }
+            },
+            {
+                "iIdEsquema": 3,
+                "iTiempo": 2,
+                "varNombre": "MESES",
+                "bActivo": 1,
+                "bVisible": 1,
+                "bCriterioMedico": 0,
+                "pivot": {
+                    "iIdVacunaxLaboratorio": 74,
+                    "iIdEsquema": 3,
+                    "iDosis": 1
+                }
+            },
+            {
+                "iIdEsquema": 4,
+                "iTiempo": 4,
+                "varNombre": "MESES",
+                "bActivo": 1,
+                "bVisible": 1,
+                "bCriterioMedico": 0,
+                "pivot": {
+                    "iIdVacunaxLaboratorio": 74,
+                    "iIdEsquema": 4,
+                    "iDosis": 2
+                }
+            },
+            {
+                "iIdEsquema": 5,
+                "iTiempo": 6,
+                "varNombre": "MESES",
+                "bActivo": 1,
+                "bVisible": 1,
+                "bCriterioMedico": 0,
+                "pivot": {
+                    "iIdVacunaxLaboratorio": 74,
+                    "iIdEsquema": 5,
+                    "iDosis": 3
+                }
+            }
+        ]
+    },
+    "observaciones": "",
+    "nota_enfermeria": "",
+    "etapa_vacunacion_id": "",
+    "tipo_poblacion_id": "",
+    "modalidadVacunacion": "intramural",
+    "jeringa": "23' G X 0,5 ml",
+    "loteJeringa": "6001",
+    "eventoPostvacunal": "",
+    "novedad_aplicacion_id": 12,
+    "fechaProxAplicacion": "",
+    "descripcionNovedad": "",
+    "idPatologia": 7
+}

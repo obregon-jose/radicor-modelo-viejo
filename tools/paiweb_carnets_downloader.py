@@ -28,7 +28,10 @@ def validar_token(token):
     try:
         res = requests.get(
             "https://paiwebservices.paiweb.gov.co:8081/api/Login/ValidateToken",
-            cookies={"access_token": token},
+            cookies={
+                
+                     "access_token": token
+                     },
             timeout=10, verify=False)
         return res.status_code == 200 and res.json() is True
     except Exception:
@@ -304,8 +307,8 @@ class PAIWebCarnetsManager(ctk.CTkFrame):
 
         self._log_info("Validando token...", "INFO")
         if not validar_token(token):
-            self._log_info("El access_token es inválido o expiró. Ingresa uno nuevo.","ERROR")
-            messagebox.showerror("Token inválido","El access_token es inválido o expiró. Ingresa uno nuevo.")
+            self._log_info("El access_token es inválido o expiró. Ingresa uno nuevo.1","ERROR")
+            messagebox.showerror("Token inválido","El access_token es inválido o expiró. Ingresa uno nuevo.1")
             self.bt.configure(state="normal", fg_color="#14b97d")
             return
 
@@ -321,6 +324,7 @@ class PAIWebCarnetsManager(ctk.CTkFrame):
 
         session = requests.Session()
         session.cookies.set("access_token", token)
+        session.cookies.set("cookiesession1", "678A3E6B8122A3C1846CF6DED4AA0340")
         headers = {"Content-Type":"application/json"}
 
         total = len(documentos)

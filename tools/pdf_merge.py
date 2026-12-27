@@ -692,3 +692,12 @@ class PDFMergerApp(ctk.CTkFrame):
             self.undo_button.configure(state="disabled")
         except Exception as e:
             messagebox.showerror("Error", f"No se pudo eliminar:\n{str(e)}")
+
+if __name__ == "__main__":
+    root = ctk.CTk()
+    root.title("Horus Health - Consulta de Afiliados")
+    root.geometry("1000x600")
+    root.minsize(850, 500)
+    app = PDFMergerApp(root)
+    app.pack(fill="both", expand=True)
+    root.mainloop()

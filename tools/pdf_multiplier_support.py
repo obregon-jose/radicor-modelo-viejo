@@ -111,7 +111,7 @@ class PDFMultiplierSupportApp(ctk.CTkFrame):
         ctk.CTkLabel(panel, text="Prefijo:", width=60, anchor="w", font=ctk.CTkFont(weight="bold")).grid(row=2, column=0, padx=(6,4), pady=4, sticky="w")
         self.prefix_entry = ctk.CTkEntry(panel)
         self.prefix_entry.grid(row=2, column=1, columnspan=2, padx=4, pady=4, sticky="ew")
-        self.prefix_entry.insert(0, "CRC_900895359_IPSP_")
+        self.prefix_entry.insert(0, "CRC_900895359_IPSP")
         
         # Botones de acción
         btn_frame = ctk.CTkFrame(panel, fg_color="transparent")
@@ -301,7 +301,7 @@ class PDFMultiplierSupportApp(ctk.CTkFrame):
             
             for idx, name in enumerate(names, 1):
                 clean_name = clean_filename(name)
-                file_name = f"{prefix}{clean_name}.pdf"
+                file_name = f"{prefix}_{clean_name}.pdf"
                 file_path = os.path.join(output_dir, file_name)
                 
                 # Evitar sobrescribir

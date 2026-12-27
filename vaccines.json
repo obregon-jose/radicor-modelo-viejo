@@ -1,211 +1,219 @@
 {
-  "FOMAG": [
+  "FOMAG_PAI": [
     {
-      "cum": "20046007-02",
+      "cum": "",
+      "codigo": "",
+      "nombre": "APLICACION DE VACUNA",
+      "precio": 5438
+    }
+  ],
+  "FOMAG_PARTICULAR": [
+    {
+      "cum": "20046007-2",
       "codigo": "1400",
       "nombre": "VACUNA ANTITETANICA",
       "precio": 20000
     },
     {
-      "cum": "20076154-02",
+      "cum": "20076154-2",
       "codigo": "1220",
       "nombre": "HEPATITIS B",
       "precio": 40000
     },
     {
-      "cum": "19904509-01",
+      "cum": "19904509-1",
       "codigo": "300",
       "nombre": "BOOSTRIX",
       "precio": 100000
     },
     {
-      "cum": "19991775-02",
+      "cum": "19991775-2",
       "codigo": "600",
       "nombre": "HAVRIX 1440",
       "precio": 130000
     },
     {
-      "cum": "19989753-03",
+      "cum": "19989753-3",
       "codigo": "700",
       "nombre": "HAVRIX 720",
       "precio": 110000
     },
     {
-      "cum": "19905376-04",
+      "cum": "19905376-4",
       "codigo": "800",
       "nombre": "INFANRIX HEXA",
       "precio": 195000
     },
     {
-      "cum": "230249-01",
+      "cum": "230249-1",
       "codigo": "900",
       "nombre": "INFANRIX PENTA",
       "precio": 155000
     },
     {
-      "cum": "20018959-03",
+      "cum": "20018959-3",
       "codigo": "2100",
       "nombre": "MENVEO",
       "precio": 194000
     },
     {
-      "cum": "227593-05",
+      "cum": "227593-5",
       "codigo": "1000",
       "nombre": "PRIORIX MMR",
       "precio": 105000
     },
     {
-      "cum": "216963-01",
+      "cum": "216963-1",
       "codigo": "1200",
       "nombre": "TWINRIX",
       "precio": 160000
     },
     {
-      "cum": "20093269-01",
+      "cum": "20093269-1",
       "codigo": "16100",
       "nombre": "GARDASIL 9",
       "precio": 590000
     },
     {
-      "cum": "19983100-01",
+      "cum": "19983100-1",
       "codigo": "1700",
       "nombre": "PNEUMOVAX 23",
       "precio": 72564
     },
     {
-      "cum": "19972534-04",
+      "cum": "19972534-1",
       "codigo": "1800",
       "nombre": "ROTATEQ",
       "precio": 210000
     },
     {
-      "cum": "20087287-01",
+      "cum": "20087287-1",
       "codigo": "4500",
       "nombre": "VARIVAX",
       "precio": 145000
     },
     {
-      "cum": "20051113-01",
+      "cum": "20051113-1",
       "codigo": "4300",
       "nombre": "NIMENRIX",
       "precio": 182500
     },
     {
-      "cum": "20011362-01",
+      "cum": "20011362-1",
       "codigo": "3501",
       "nombre": "PREVENAR 13 UNI",
       "precio": 174071
     },
     {
-      "cum": "20011362-03",
+      "cum": "20011362-3",
       "codigo": "2200",
       "nombre": "PREVENAR 13 MULTI",
       "precio": 174071
     },
     {
-      "cum": "19986384-01",
+      "cum": "19986384-1",
       "codigo": "2300",
       "nombre": "ADACEL D.P.T CAJA x 1 VIAL",
       "precio": 100000
     },
     {
-      "cum": "213330-02",
+      "cum": "213330-2",
       "codigo": "2401",
       "nombre": "AVAXIM ADULTO",
       "precio": 130000
     },
     {
-      "cum": "19939796-01",
+      "cum": "19939796-1",
       "codigo": "2500",
       "nombre": "AVAXIM PEDIATRICA",
       "precio": 115000
     },
     {
-      "cum": "20147296-01",
+      "cum": "20147296-1",
       "codigo": "2603",
       "nombre": "VAXIGRIP",
       "precio": 45000
     },
     {
-      "cum": "20072153-01",
+      "cum": "20072153-1",
       "codigo": "3800",
       "nombre": "HEXAXIM",
       "precio": 195000
     },
     {
-      "cum": "20012256-04",
+      "cum": "20012256-4",
       "codigo": "2700",
       "nombre": "MENACTRA",
       "precio": 194000
     },
     {
-      "cum": "19935127-02",
+      "cum": "19935127-2",
       "codigo": "2800",
       "nombre": "PENTAXIM",
       "precio": 150000
     },
     {
-      "cum": "47588-01",
+      "cum": "47855-1",
       "codigo": "3000",
       "nombre": "STAMARIL",
       "precio": 105000
     },
     {
-      "cum": "19933276-01",
+      "cum": "19933276-1",
       "codigo": "3300",
       "nombre": "TETRAXIM",
       "precio": 130000
     },
     {
-      "cum": "41360-03",
+      "cum": "41360-3",
       "codigo": "3400",
       "nombre": "TYPHIM VI",
       "precio": 140000
     },
     {
-      "cum": "34332-01",
+      "cum": "34332-1",
       "codigo": "3900",
       "nombre": "VERORAB",
       "precio": 160000
     },
     {
-      "cum": "20146427-01",
+      "cum": "20146427-1",
       "codigo": "2602",
       "nombre": "INFLUVAC",
       "precio": 45000
     },
     {
-      "cum": "20135903-02",
+      "cum": "20135903-2",
       "codigo": "4102",
       "nombre": "PPD",
       "precio": 40000
     },
     {
-      "cum": "20211243-01",
+      "cum": "20211243-1",
       "codigo": "2110",
       "nombre": "BEXSERO",
       "precio": 580000
     },
     {
-      "cum": "20236367-01",
+      "cum": "20236367-1",
       "codigo": "1910",
       "nombre": "SHINGRIX",
       "precio": 950000
     },
     {
-      "cum": "20232785-01",
+      "cum": "20232785-1",
       "codigo": "3505",
       "nombre": "VAXNEUVANCE",
       "precio": 194703
     },
     {
-      "cum": "20068498-01",
+      "cum": "20068498-1",
       "codigo": "4200",
       "nombre": "PROQUAD",
       "precio": 240000
     },
     {
-      "cum": "20201965-01",
+      "cum": "20201965-1",
       "codigo": "4210",
       "nombre": "QDENGA",
       "precio": 280000

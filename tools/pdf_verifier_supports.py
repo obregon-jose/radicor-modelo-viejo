@@ -29,7 +29,7 @@ def extract_document_from_filename(filename: str) -> str:
     else:
         last_part = name
     
-    pattern = r'^(CC|TI|CE|RC|PA|PE|NIT|CD|SC|CN|AS|MS)(\d+)$'
+    pattern = r'^(CC|TI|CE|RC|PA|PE|NIT|CD|SC|CN|AS|MS|PT)(\d+)$'
     match = re.match(pattern, last_part.upper())
     
     if match:
@@ -45,7 +45,7 @@ def extract_document_from_input(text: str) -> str:
     
     text_clean = text.strip().upper()
     
-    pattern = r'^(CC|TI|CE|RC|PA|PE|NIT|CD|SC|CN|AS|MS)[\s\-_]*(\d+)$'
+    pattern = r'^(CC|TI|CE|RC|PA|PE|NIT|CD|SC|CN|AS|MS|PT)[\s\-_]*(\d+)$'
     match = re.match(pattern, text_clean)
     
     if match:
